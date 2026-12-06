@@ -1,0 +1,48 @@
+:root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif; color: #172c3b; background: #f3f6f8; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+body { padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.platform-info { margin-bottom: 12px; }
+.platform-info p:empty { display: none; }
+#apply-update { min-height: 44px; padding: 8px 12px; margin-top: 8px; background: #fff; border: 1px solid #a7b8c3; border-radius: 8px; color: #172c3b; }
+main { width: min(100% - 32px, 800px); margin: 0 auto; padding: 30px 0 18px; }
+header { margin-bottom: 24px; }
+.eyebrow { color: #24665e; font-size: .82rem; font-weight: 700; letter-spacing: .08em; margin: 0 0 8px; }
+h1 { font-size: clamp(1.35rem, 4vw, 1.9rem); margin: 0 0 6px; }
+.sub { font-size: .85rem; color: #586b78; margin: 0; }
+details { background: #fff; border: 1px solid #d5dfe5; border-radius: 12px; margin-bottom: 16px; }
+summary { cursor: pointer; padding: 15px 18px; font-weight: 600; min-height: 48px; }
+.settings-grid { padding: 0 18px 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+label { font-size: .85rem; font-weight: 600; display: grid; gap: 7px; }
+select { width: 100%; min-height: 46px; font: inherit; color: inherit; background: #fff; border: 1px solid #a7b8c3; border-radius: 7px; padding: 8px; }
+.study { background: #fff; border: 1px solid #d5dfe5; border-radius: 16px; padding: 22px; }
+.metadata { display: flex; justify-content: space-between; gap: 12px; color: #586b78; font-size: .9rem; font-variant-numeric: tabular-nums; }
+#stars { color: #85610c; }
+.card { min-height: 290px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 14px; padding: 24px 0; overflow-wrap: anywhere; }
+button { font: inherit; cursor: pointer; touch-action: manipulation; }
+#question { font-size: clamp(1.7rem, 6vw, 2.8rem); font-weight: 700; line-height: 1.4; padding: 10px; max-width: 100%; border: 0; background: transparent; color: #172c3b; border-radius: 8px; }
+.hint { font-size: .78rem; color: #687b87; margin: 0; }
+#answer { font-size: clamp(1.4rem, 5vw, 2rem); color: #21675c; margin: 0; min-height: 1.5em; line-height: 1.5; }
+#status { text-align: center; color: #586b78; font-size: .85rem; min-height: 1.5em; }
+.controls { display: grid; grid-template-columns: 1fr 1.35fr 1fr; gap: 10px; }
+.controls button { min-height: 52px; border: 1px solid #b6c5ce; border-radius: 9px; background: #fff; color: #172c3b; font-weight: 600; }
+.controls #play { background: #21675c; color: #fff; border-color: #21675c; }
+button:disabled { cursor: default; opacity: .5; }
+button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #388db9; outline-offset: 3px; }
+footer { text-align: center; font-size: .75rem; color: #687b87; padding-top: 20px; }
+.mode-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.reset-settings { margin: 0 18px 18px; border: 1px solid #d5dfe5; border-radius: 8px; }
+#card, #question { touch-action: pan-y pinch-zoom; }
+#card { overscroll-behavior-x: contain; }
+#speak { min-height: 44px; padding: 8px 16px; border: 1px solid #a7b8c3; border-radius: 8px; background: #fff; color: #21675c; font-size: .85rem; }
+#speech-message:empty { display: none; }
+#speech-message { text-align: center; }
+#storage-message:empty { display: none; }
+#storage-message { margin: 0 0 12px; color: #85610c; }
+#weak-count { font-size: .85rem; }
+progress { width: 100%; height: 10px; accent-color: #21675c; margin: 8px 0 18px; }
+.weak-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 10px; }
+.weak-controls button { flex: 1 1 180px; min-height: 48px; padding: 10px; border: 1px solid #a7b8c3; border-radius: 9px; color: #172c3b; background: #fff; }
+#weak-current[aria-pressed="true"] { background: #edf5f1; border-color: #21675c; }
+@media (max-width: 400px) { main { width: calc(100% - 24px); padding-top: 20px; } .study { padding: 16px; } .settings-grid { grid-template-columns: 1fr; } .controls { gap: 6px; } }
+@media (max-height: 550px) and (orientation: landscape) { main { padding-top: 14px; } header { margin-bottom: 12px; } .card { min-height: 150px; gap: 6px; padding: 12px 0; } .study { padding: 16px; } footer { padding-top: 12px; } }

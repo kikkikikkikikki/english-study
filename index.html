@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#235a91">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="英語学習">
+  <title>北筑高校受験対策｜英語学習</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <script src="pwa.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">北筑高校受験対策</p><h1>英単語・英熟語学習</h1></header>
+    <details id="settings">
+      <summary>学習設定</summary>
+      <div class="settings-grid">
+        <label>出題方向<select id="direction"><option value="en-ja">英語 → 日本語</option><option value="ja-en">日本語 → 英語</option></select></label>
+        <label>出題の種類<select id="type"><option value="all">すべて</option><option value="word">単語</option><option value="phrase">熟語</option></select></label>
+        <label>重要度<select id="priority"><option value="all">すべて</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label>
+        <label>英語の表示時間<select id="english-time"><option value="1">1秒</option><option value="2" selected>2秒</option><option value="3">3秒</option><option value="4">4秒</option><option value="5">5秒</option></select></label>
+        <label>日本語の表示時間<select id="japanese-time"><option value="1">1秒</option><option value="2">2秒</option><option value="3">3秒</option><option value="4">4秒</option><option value="5">5秒</option></select></label>
+        <label>自動読み上げ<select id="auto-speech"><option value="off">OFF</option><option value="on">ON</option></select></label>
+        <label>読み上げ速度<select id="speech-rate"><option value="0.5">0.5倍</option><option value="0.6">0.6倍</option><option value="0.7">0.7倍</option><option value="0.8">0.8倍</option><option value="0.9">0.9倍</option><option value="1" selected>1.0倍</option><option value="1.1">1.1倍</option><option value="1.2">1.2倍</option><option value="1.3">1.3倍</option><option value="1.4">1.4倍</option><option value="1.5">1.5倍</option></select></label>
+      </div>
+      <fieldset class="reset-settings"><legend>データのリセット</legend><p class="hint">実行前に消去する内容を確認します。</p><div class="weak-controls"><button id="reset-progress" type="button" disabled>学習進捗をリセット</button><button id="reset-weak" type="button" disabled>苦手登録をリセット</button><button id="reset-settings" type="button" disabled>設定をリセット</button><button id="reset-all" type="button" disabled>全データをリセット</button></div></fieldset>
+    </details>
+    <p id="storage-message" class="hint" role="status"></p>
+    <div class="platform-info"><p id="pwa-status" class="hint" role="status"></p><button id="apply-update" type="button" hidden>学習を停止して更新</button><p id="wake-status" class="hint" role="status"></p></div>
+    <section class="study" aria-label="学習カード">
+      <div class="mode-row"><label>学習モード<select id="mode"><option value="normal">通常学習</option><option value="review">苦手復習</option></select></label><span id="weak-count">苦手登録：0問</span></div>
+      <p id="progress-text" class="sub">1周目 · 学習済み 0 / 0問 · 0％</p>
+      <progress id="progress" max="100" value="0" aria-label="現在の周回で答えを確認した割合"></progress>
+      <div class="metadata"><span id="position">0 / 0 問</span><span id="stars"></span></div>
+      <div class="card" id="card">
+        <p id="kind" class="sub"></p>
+        <button id="question" type="button" disabled aria-describedby="hint">読み込み中…</button>
+        <p id="hint" class="hint">問題文をタップすると答えを表示</p>
+        <p id="answer" aria-live="polite"></p>
+        <button id="speak" type="button" disabled aria-label="英語を読み上げる">🔊 英語を聞く</button>
+      </div>
+      <p id="speech-message" class="hint" role="status"></p>
+      <p id="status" role="status">問題データを読み込んでいます</p>
+      <nav class="controls" aria-label="学習操作">
+        <button id="previous" type="button" disabled>← 前へ</button>
+        <button id="play" type="button" disabled>▶ 再生</button>
+        <button id="next" type="button" disabled>次へ →</button>
+      </nav>
+      <div class="weak-controls"><button id="weak-current" type="button" disabled>この問題を苦手登録</button><button id="weak-previous" type="button" disabled>直前の問題を苦手登録</button></div>
+      <p id="previous-label" class="hint">直前の問題：なし</p>
+    </section>
+    <footer>短い時間で、ひとつずつ。</footer>
+  </main>
+</body>
+</html>
