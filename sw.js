@@ -1,6 +1,6 @@
 "use strict";
 // Change VERSION whenever any cached file changes. Deploy the full release together.
-const VERSION = "v9-set02-1";
+const VERSION = "v10-set03-1";
 const PREFIX = "hokuchiku-english:" + self.registration.scope + ":";
 const CACHE = PREFIX + VERSION;
 const FILES = ["index.html", "style.css", "app.js", "pwa.js", "data/questions.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
