@@ -12983,5 +12983,2455 @@
     "japanese": "～だろうか・～かどうか気になる",
     "type": "phrase",
     "priority": 2
+  },
+  {
+    "id": "vocab-1851",
+    "english": "ski",
+    "japanese": "スキーをする",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1852",
+    "english": "skate",
+    "japanese": "スケートをする",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1853",
+    "english": "chew",
+    "japanese": "かむ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1854",
+    "english": "swallow",
+    "japanese": "飲み込む",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1855",
+    "english": "board",
+    "japanese": "（乗り物に）乗り込む・板",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1856",
+    "english": "cycle",
+    "japanese": "自転車に乗る・周期",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1857",
+    "english": "approach",
+    "japanese": "近づく・取り組み方",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1858",
+    "english": "delay",
+    "japanese": "遅らせる・遅れ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1859",
+    "english": "reserve",
+    "japanese": "予約する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1860",
+    "english": "advertise",
+    "japanese": "宣伝する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1861",
+    "english": "assist",
+    "japanese": "手助けする",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1862",
+    "english": "register",
+    "japanese": "登録する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1863",
+    "english": "hire",
+    "japanese": "雇う",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1864",
+    "english": "comfort",
+    "japanese": "慰める・慰め・快適さ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1865",
+    "english": "bother",
+    "japanese": "困らせる・面倒をかける",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1866",
+    "english": "interrupt",
+    "japanese": "さえぎる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1867",
+    "english": "argue",
+    "japanese": "議論する・言い争う",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1868",
+    "english": "defend",
+    "japanese": "守る",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1869",
+    "english": "state",
+    "japanese": "述べる・状態・州",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1870",
+    "english": "refer",
+    "japanese": "～について述べる・参照する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1871",
+    "english": "indicate",
+    "japanese": "示す",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1872",
+    "english": "represent",
+    "japanese": "表す・代表する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1873",
+    "english": "reflect",
+    "japanese": "反映する・反射する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1874",
+    "english": "confirm",
+    "japanese": "確認する",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1875",
+    "english": "assume",
+    "japanese": "～だと仮定する・～だと思う",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1876",
+    "english": "intend",
+    "japanese": "～するつもりである",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1877",
+    "english": "hesitate",
+    "japanese": "ためらう",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1878",
+    "english": "attempt",
+    "japanese": "試みる・試み",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1879",
+    "english": "determine",
+    "japanese": "決定する・特定する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1880",
+    "english": "concern",
+    "japanese": "関係する・心配させる・心配",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1881",
+    "english": "disappoint",
+    "japanese": "がっかりさせる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1882",
+    "english": "distribute",
+    "japanese": "配る",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1883",
+    "english": "consume",
+    "japanese": "消費する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1884",
+    "english": "generate",
+    "japanese": "生み出す",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1885",
+    "english": "store",
+    "japanese": "蓄える・保管する・店",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1886",
+    "english": "attach",
+    "japanese": "取り付ける",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1887",
+    "english": "combine",
+    "japanese": "組み合わせる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1888",
+    "english": "preserve",
+    "japanese": "保存する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1889",
+    "english": "cure",
+    "japanese": "（病気を）治す・治療法",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1890",
+    "english": "injure",
+    "japanese": "けがをさせる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1891",
+    "english": "spill",
+    "japanese": "こぼす",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1892",
+    "english": "leak",
+    "japanese": "漏れる・漏らす",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1893",
+    "english": "trap",
+    "japanese": "閉じ込める・わな",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1894",
+    "english": "harvest",
+    "japanese": "収穫する・収穫",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1895",
+    "english": "tend",
+    "japanese": "～する傾向がある",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1896",
+    "english": "adjust",
+    "japanese": "調整する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1897",
+    "english": "download",
+    "japanese": "ダウンロードする",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1898",
+    "english": "charge",
+    "japanese": "充電する・料金を請求する・料金",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1899",
+    "english": "calculate",
+    "japanese": "計算する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1900",
+    "english": "launch",
+    "japanese": "打ち上げる・開始する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1901",
+    "english": "benefit",
+    "japanese": "利益を得る・～の役に立つ・利点",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1902",
+    "english": "educate",
+    "japanese": "教育する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1903",
+    "english": "dislike",
+    "japanese": "嫌う・好まない",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1904",
+    "english": "update",
+    "japanese": "更新する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1905",
+    "english": "upload",
+    "japanese": "アップロードする",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1906",
+    "english": "essay",
+    "japanese": "作文・小論文",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1907",
+    "english": "eraser",
+    "japanese": "消しゴム",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1908",
+    "english": "schedule",
+    "japanese": "予定・日程・予定に入れる",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1909",
+    "english": "score",
+    "japanese": "得点・得点する",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1910",
+    "english": "quiz",
+    "japanese": "小テスト・クイズ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1911",
+    "english": "English",
+    "japanese": "英語・英語の・イングランドの",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1912",
+    "english": "towel",
+    "japanese": "タオル",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1913",
+    "english": "mirror",
+    "japanese": "鏡",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1914",
+    "english": "shelf",
+    "japanese": "棚",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1915",
+    "english": "pocket",
+    "japanese": "ポケット",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1916",
+    "english": "jacket",
+    "japanese": "上着",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1917",
+    "english": "knife",
+    "japanese": "ナイフ・包丁",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1918",
+    "english": "chopsticks",
+    "japanese": "箸（はし）",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1919",
+    "english": "salad",
+    "japanese": "サラダ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1920",
+    "english": "sandwich",
+    "japanese": "サンドイッチ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1921",
+    "english": "dessert",
+    "japanese": "デザート",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1922",
+    "english": "subway",
+    "japanese": "地下鉄",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1923",
+    "english": "platform",
+    "japanese": "（駅の）ホーム・台",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1924",
+    "english": "route",
+    "japanese": "道筋・経路",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1925",
+    "english": "passport",
+    "japanese": "パスポート",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1926",
+    "english": "staff",
+    "japanese": "職員・スタッフ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1927",
+    "english": "stranger",
+    "japanese": "知らない人",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1928",
+    "english": "guest",
+    "japanese": "客・招待客",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1929",
+    "english": "host",
+    "japanese": "主催者・客をもてなす人",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1930",
+    "english": "relative",
+    "japanese": "親戚",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1931",
+    "english": "generation",
+    "japanese": "世代",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1932",
+    "english": "barrier",
+    "japanese": "妨げ・障壁（しょうへき）",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1933",
+    "english": "responsibility",
+    "japanese": "責任",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1934",
+    "english": "opportunity",
+    "japanese": "機会",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1935",
+    "english": "relationship",
+    "japanese": "関係",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1936",
+    "english": "manners",
+    "japanese": "礼儀・マナー",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1937",
+    "english": "custom",
+    "japanese": "習慣・慣習",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1938",
+    "english": "gesture",
+    "japanese": "身ぶり",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1939",
+    "english": "symbol",
+    "japanese": "象徴・記号",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1940",
+    "english": "nation",
+    "japanese": "国・国家",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1941",
+    "english": "region",
+    "japanese": "地域",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1942",
+    "english": "career",
+    "japanese": "職業・経歴",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1943",
+    "english": "athlete",
+    "japanese": "運動選手",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1944",
+    "english": "coach",
+    "japanese": "指導者・指導する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1945",
+    "english": "surface",
+    "japanese": "表面",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1946",
+    "english": "shape",
+    "japanese": "形・形づくる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1947",
+    "english": "size",
+    "japanese": "大きさ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1948",
+    "english": "weight",
+    "japanese": "重さ・体重",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1949",
+    "english": "height",
+    "japanese": "高さ・身長",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1950",
+    "english": "length",
+    "japanese": "長さ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1951",
+    "english": "speed",
+    "japanese": "速さ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1952",
+    "english": "device",
+    "japanese": "装置・機器",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1953",
+    "english": "network",
+    "japanese": "ネットワーク",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1954",
+    "english": "file",
+    "japanese": "ファイル",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1955",
+    "english": "pond",
+    "japanese": "池",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1956",
+    "english": "wildlife",
+    "japanese": "野生生物",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1957",
+    "english": "wing",
+    "japanese": "翼",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1958",
+    "english": "butterfly",
+    "japanese": "チョウ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1959",
+    "english": "whale",
+    "japanese": "クジラ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1960",
+    "english": "elephant",
+    "japanese": "ゾウ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1961",
+    "english": "zoo",
+    "japanese": "動物園",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1962",
+    "english": "evidence",
+    "japanese": "証拠",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1963",
+    "english": "solution",
+    "japanese": "解決策",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1964",
+    "english": "summary",
+    "japanese": "要約",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1965",
+    "english": "conclusion",
+    "japanese": "結論",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1966",
+    "english": "feature",
+    "japanese": "特徴",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1967",
+    "english": "factor",
+    "japanese": "要因",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1968",
+    "english": "disadvantage",
+    "japanese": "不利な点・欠点",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1969",
+    "english": "process",
+    "japanese": "過程・処理する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1970",
+    "english": "pattern",
+    "japanese": "型・模様",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1971",
+    "english": "risk",
+    "japanese": "危険性",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1972",
+    "english": "issue",
+    "japanese": "問題・論点",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1973",
+    "english": "task",
+    "japanese": "課題・仕事",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1974",
+    "english": "option",
+    "japanese": "選択肢",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1975",
+    "english": "possibility",
+    "japanese": "可能性",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1976",
+    "english": "truth",
+    "japanese": "真実",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1977",
+    "english": "behavior",
+    "japanese": "行動",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1978",
+    "english": "attitude",
+    "japanese": "態度",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1979",
+    "english": "confidence",
+    "japanese": "自信",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1980",
+    "english": "courage",
+    "japanese": "勇気",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1981",
+    "english": "patience",
+    "japanese": "我慢強さ・忍耐（にんたい）",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1982",
+    "english": "injury",
+    "japanese": "けが",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1983",
+    "english": "headache",
+    "japanese": "頭痛",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1984",
+    "english": "diet",
+    "japanese": "食事・食生活",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1985",
+    "english": "treatment",
+    "japanese": "治療",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1986",
+    "english": "ambulance",
+    "japanese": "救急車",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1987",
+    "english": "emergency",
+    "japanese": "緊急事態",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1988",
+    "english": "instrument",
+    "japanese": "楽器・器具",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1989",
+    "english": "concert",
+    "japanese": "コンサート",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1990",
+    "english": "theater",
+    "japanese": "劇場・映画館",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1991",
+    "english": "photograph",
+    "japanese": "写真",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1992",
+    "english": "race",
+    "japanese": "競走・競争・人種",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1993",
+    "english": "prize",
+    "japanese": "賞・賞品",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-1994",
+    "english": "north",
+    "japanese": "北・北の・北へ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1995",
+    "english": "south",
+    "japanese": "南・南の・南へ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1996",
+    "english": "east",
+    "japanese": "東・東の・東へ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1997",
+    "english": "west",
+    "japanese": "西・西の・西へ",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1998",
+    "english": "noon",
+    "japanese": "正午",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-1999",
+    "english": "midnight",
+    "japanese": "真夜中",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2000",
+    "english": "weekday",
+    "japanese": "平日",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2001",
+    "english": "yen",
+    "japanese": "円（通貨）",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2002",
+    "english": "pet",
+    "japanese": "ペット",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2003",
+    "english": "apartment",
+    "japanese": "アパートなどの一室",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2004",
+    "english": "crosswalk",
+    "japanese": "横断歩道",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2005",
+    "english": "alphabet",
+    "japanese": "アルファベット",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2006",
+    "english": "Japanese",
+    "japanese": "日本語・日本人・日本の",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2007",
+    "english": "ruler",
+    "japanese": "定規",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2008",
+    "english": "principal",
+    "japanese": "校長",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2009",
+    "english": "song",
+    "japanese": "歌",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2010",
+    "english": "baseball",
+    "japanese": "野球",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2011",
+    "english": "tennis",
+    "japanese": "テニス",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2012",
+    "english": "piano",
+    "japanese": "ピアノ",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2013",
+    "english": "guitar",
+    "japanese": "ギター",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2014",
+    "english": "disability",
+    "japanese": "障がい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2015",
+    "english": "fare",
+    "japanese": "運賃",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2016",
+    "english": "luggage",
+    "japanese": "荷物（旅行など）",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2017",
+    "english": "temple",
+    "japanese": "寺院",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2018",
+    "english": "fee",
+    "japanese": "料金・手数料",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2019",
+    "english": "oxygen",
+    "japanese": "酸素",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2020",
+    "english": "breath",
+    "japanese": "息（いき）",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2021",
+    "english": "loose",
+    "japanese": "ゆるい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2022",
+    "english": "tight",
+    "japanese": "きつい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2023",
+    "english": "rough",
+    "japanese": "ざらざらした・大まかな",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2024",
+    "english": "plain",
+    "japanese": "無地の・飾り気のない・明白な・平原",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2025",
+    "english": "spicy",
+    "japanese": "辛（から）い",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2026",
+    "english": "frozen",
+    "japanese": "凍った",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2027",
+    "english": "flexible",
+    "japanese": "柔軟な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2028",
+    "english": "elderly",
+    "japanese": "高齢の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2029",
+    "english": "rude",
+    "japanese": "失礼な",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2030",
+    "english": "shy",
+    "japanese": "恥ずかしがりの",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2031",
+    "english": "cheerful",
+    "japanese": "明るい・陽気な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2032",
+    "english": "selfish",
+    "japanese": "自分勝手な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2033",
+    "english": "generous",
+    "japanese": "気前のよい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2034",
+    "english": "confident",
+    "japanese": "自信のある",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2035",
+    "english": "upset",
+    "japanese": "動揺した・気分を害した",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2036",
+    "english": "anxious",
+    "japanese": "心配している・不安な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2037",
+    "english": "pleased",
+    "japanese": "喜んでいる・うれしい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2038",
+    "english": "smart",
+    "japanese": "頭のよい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2039",
+    "english": "major",
+    "japanese": "主要な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2040",
+    "english": "entire",
+    "japanese": "全体の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2041",
+    "english": "general",
+    "japanese": "一般的な",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2042",
+    "english": "particular",
+    "japanese": "特定の・特別な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2043",
+    "english": "specific",
+    "japanese": "具体的な・特定の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2044",
+    "english": "unique",
+    "japanese": "唯一の・独特の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2045",
+    "english": "rare",
+    "japanese": "珍しい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2046",
+    "english": "typical",
+    "japanese": "典型的な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2047",
+    "english": "various",
+    "japanese": "さまざまな",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2048",
+    "english": "original",
+    "japanese": "元の・独創的な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2049",
+    "english": "urban",
+    "japanese": "都市の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2050",
+    "english": "rural",
+    "japanese": "農村の・田舎の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2051",
+    "english": "historical",
+    "japanese": "歴史に関する",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2052",
+    "english": "limited",
+    "japanese": "限られた",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2053",
+    "english": "complex",
+    "japanese": "複雑な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2054",
+    "english": "essential",
+    "japanese": "欠かせない",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2055",
+    "english": "efficient",
+    "japanese": "効率のよい",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2056",
+    "english": "accurate",
+    "japanese": "正確な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2057",
+    "english": "obvious",
+    "japanese": "明らかな",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2058",
+    "english": "temporary",
+    "japanese": "一時的な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2059",
+    "english": "sustainable",
+    "japanese": "持続可能な",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2060",
+    "english": "reusable",
+    "japanese": "再利用できる",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2061",
+    "english": "electronic",
+    "japanese": "電子の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2062",
+    "english": "automatic",
+    "japanese": "自動の",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2063",
+    "english": "visible",
+    "japanese": "目に見える",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2064",
+    "english": "nearby",
+    "japanese": "近くの・近くに",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2065",
+    "english": "daily",
+    "japanese": "毎日の・毎日",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2066",
+    "english": "thus",
+    "japanese": "したがって・このように",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2067",
+    "english": "moreover",
+    "japanese": "さらに",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2068",
+    "english": "similarly",
+    "japanese": "同様に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2069",
+    "english": "indeed",
+    "japanese": "実際に・確かに",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2070",
+    "english": "particularly",
+    "japanese": "特に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2071",
+    "english": "mostly",
+    "japanese": "主に・大部分は",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2072",
+    "english": "mainly",
+    "japanese": "主に",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2073",
+    "english": "generally",
+    "japanese": "一般に",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2074",
+    "english": "certainly",
+    "japanese": "確かに",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2075",
+    "english": "fortunately",
+    "japanese": "幸いにも",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2076",
+    "english": "unfortunately",
+    "japanese": "残念ながら",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2077",
+    "english": "eventually",
+    "japanese": "結局・最終的に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2078",
+    "english": "gradually",
+    "japanese": "徐々に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2079",
+    "english": "slowly",
+    "japanese": "ゆっくりと",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2080",
+    "english": "regularly",
+    "japanese": "定期的に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2081",
+    "english": "frequently",
+    "japanese": "頻繁に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2082",
+    "english": "rarely",
+    "japanese": "めったに～ない",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2083",
+    "english": "directly",
+    "japanese": "直接に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2084",
+    "english": "currently",
+    "japanese": "現在",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2085",
+    "english": "originally",
+    "japanese": "もともと",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2086",
+    "english": "safely",
+    "japanese": "安全に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2087",
+    "english": "quietly",
+    "japanese": "静かに",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2088",
+    "english": "closely",
+    "japanese": "密接に・注意深く",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2089",
+    "english": "seriously",
+    "japanese": "真剣に・深刻に",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2090",
+    "english": "quite",
+    "japanese": "かなり",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2091",
+    "english": "somewhere",
+    "japanese": "どこかに",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2092",
+    "english": "nowhere",
+    "japanese": "どこにも～ない",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2093",
+    "english": "upstairs",
+    "japanese": "上の階に",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2094",
+    "english": "downstairs",
+    "japanese": "下の階に",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2095",
+    "english": "ahead",
+    "japanese": "前方に・先に",
+    "type": "word",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2096",
+    "english": "apart",
+    "japanese": "離れて",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2097",
+    "english": "throughout",
+    "japanese": "（～の間）ずっと・（～の）至る所で",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2098",
+    "english": "opposite",
+    "japanese": "～の向かいに・反対の・反対のもの",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2099",
+    "english": "per",
+    "japanese": "～につき",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2100",
+    "english": "dozen",
+    "japanese": "ダース（12個）",
+    "type": "word",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2101",
+    "english": "in my opinion",
+    "japanese": "私の意見では",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2102",
+    "english": "I don't think so.",
+    "japanese": "そうは思いません",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2103",
+    "english": "I see.",
+    "japanese": "なるほど・わかりました",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2104",
+    "english": "It's up to you.",
+    "japanese": "あなた次第です",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2105",
+    "english": "One reason is that ...",
+    "japanese": "理由の一つは～ということだ",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2106",
+    "english": "The reason why ...",
+    "japanese": "～する理由",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2107",
+    "english": "This is because ...",
+    "japanese": "これは～だからだ",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2108",
+    "english": "That is why ...",
+    "japanese": "そういうわけで～",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2109",
+    "english": "first of all",
+    "japanese": "まず第一に",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2110",
+    "english": "above all",
+    "japanese": "とりわけ",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2111",
+    "english": "what is more",
+    "japanese": "さらに",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2112",
+    "english": "in addition to",
+    "japanese": "～に加えて",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2113",
+    "english": "in conclusion",
+    "japanese": "結論として",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2114",
+    "english": "in the same way",
+    "japanese": "同じように",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2115",
+    "english": "on the contrary",
+    "japanese": "それどころか・それとは反対に",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2116",
+    "english": "in the end",
+    "japanese": "結局",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2117",
+    "english": "for this reason",
+    "japanese": "このため・この理由で",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2118",
+    "english": "in that case",
+    "japanese": "その場合には",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2119",
+    "english": "result in",
+    "japanese": "～という結果をもたらす",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2120",
+    "english": "result from",
+    "japanese": "～から生じる",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2121",
+    "english": "lead to",
+    "japanese": "～につながる・～を引き起こす",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2122",
+    "english": "contribute to",
+    "japanese": "～に貢献する・～の一因となる",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2123",
+    "english": "make progress",
+    "japanese": "進歩する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2124",
+    "english": "make an effort",
+    "japanese": "努力する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2125",
+    "english": "make use of",
+    "japanese": "～を利用する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2126",
+    "english": "take advantage of",
+    "japanese": "～をうまく利用する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2127",
+    "english": "play a role in",
+    "japanese": "～で役割を果たす",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2128",
+    "english": "brush one's teeth",
+    "japanese": "歯を磨く",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2129",
+    "english": "do the dishes",
+    "japanese": "皿を洗う",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2130",
+    "english": "do the laundry",
+    "japanese": "洗濯する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2131",
+    "english": "go to bed",
+    "japanese": "寝る",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2132",
+    "english": "get dressed",
+    "japanese": "服を着る",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2133",
+    "english": "get married",
+    "japanese": "結婚する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2134",
+    "english": "miss the bus",
+    "japanese": "バスに乗り遅れる",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2135",
+    "english": "make a reservation",
+    "japanese": "予約する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2136",
+    "english": "have a fever",
+    "japanese": "熱がある",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2137",
+    "english": "have a headache",
+    "japanese": "頭痛がする",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2138",
+    "english": "take a deep breath",
+    "japanese": "深呼吸する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2139",
+    "english": "keep a promise",
+    "japanese": "約束を守る",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2140",
+    "english": "be out of order",
+    "japanese": "故障している",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2141",
+    "english": "be in charge of",
+    "japanese": "～を担当している",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2142",
+    "english": "be short of",
+    "japanese": "～が不足している",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2143",
+    "english": "be supposed to do",
+    "japanese": "～することになっている・～すべきだ",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2144",
+    "english": "look back on",
+    "japanese": "～を振り返る",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2145",
+    "english": "get rid of",
+    "japanese": "～を取り除く",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2146",
+    "english": "go through",
+    "japanese": "～を経験する・～を通り抜ける",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2147",
+    "english": "come over",
+    "japanese": "（人の家などに）訪ねて来る",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2148",
+    "english": "take over",
+    "japanese": "～を引き継ぐ",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2149",
+    "english": "put together",
+    "japanese": "～を組み立てる",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2150",
+    "english": "turn over",
+    "japanese": "～を裏返す",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2151",
+    "english": "give out",
+    "japanese": "～を配る",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2152",
+    "english": "run into",
+    "japanese": "～に偶然出会う・～にぶつかる",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2153",
+    "english": "pass away",
+    "japanese": "亡くなる",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2154",
+    "english": "move on",
+    "japanese": "次に進む",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2155",
+    "english": "drop by",
+    "japanese": "立ち寄る",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2156",
+    "english": "fill out",
+    "japanese": "～に記入する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2157",
+    "english": "work out",
+    "japanese": "運動する・うまくいく・解決する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2158",
+    "english": "keep up with",
+    "japanese": "～についていく",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2159",
+    "english": "stay away from",
+    "japanese": "～に近づかない",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2160",
+    "english": "hang up",
+    "japanese": "電話を切る",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2161",
+    "english": "call back",
+    "japanese": "電話をかけ直す",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2162",
+    "english": "apply for",
+    "japanese": "～に応募する・～を申し込む",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2163",
+    "english": "refer to",
+    "japanese": "～について述べる・～を参照する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2164",
+    "english": "share A with B",
+    "japanese": "AをBと共有する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2165",
+    "english": "explain A to B",
+    "japanese": "AをBに説明する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2166",
+    "english": "warn A not to do",
+    "japanese": "Aに～しないよう警告する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2167",
+    "english": "protect A from B",
+    "japanese": "AをBから守る",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2168",
+    "english": "compare A to B",
+    "japanese": "AをBにたとえる・AをBと比較する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2169",
+    "english": "mistake A for B",
+    "japanese": "AをBと間違える",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2170",
+    "english": "regard A as B",
+    "japanese": "AをBとみなす",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2171",
+    "english": "advise A to do",
+    "japanese": "Aに～するよう助言する・勧める",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2172",
+    "english": "promise to do",
+    "japanese": "～することを約束する",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2173",
+    "english": "refuse to do",
+    "japanese": "～するのを断る・～することを拒む（こばむ）",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2174",
+    "english": "offer to do",
+    "japanese": "～することを申し出る",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2175",
+    "english": "fail to do",
+    "japanese": "～できない・～し損なう",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2176",
+    "english": "tend to do",
+    "japanese": "～する傾向がある",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2177",
+    "english": "can't help doing",
+    "japanese": "～せずにはいられない",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2178",
+    "english": "consider doing",
+    "japanese": "～することを検討する",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2179",
+    "english": "hear A do",
+    "japanese": "Aが～するのを聞く",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2180",
+    "english": "have A done",
+    "japanese": "Aを～してもらう",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2181",
+    "english": "keep A doing",
+    "japanese": "Aに～させ続ける",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2182",
+    "english": "It is time to do",
+    "japanese": "～する時間だ",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2183",
+    "english": "whether to do",
+    "japanese": "～すべきかどうか",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2184",
+    "english": "no matter where",
+    "japanese": "どこで～しても・どこへ～しても",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2185",
+    "english": "twice as ... as",
+    "japanese": "～の2倍…だ",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2186",
+    "english": "one ... the other ...",
+    "japanese": "一方は～、もう一方は…",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2187",
+    "english": "not ... anymore",
+    "japanese": "もう～ない",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2188",
+    "english": "plenty of",
+    "japanese": "たくさんの～",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2189",
+    "english": "a variety of",
+    "japanese": "さまざまな～",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2190",
+    "english": "at noon",
+    "japanese": "正午に",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2191",
+    "english": "all year round",
+    "japanese": "一年中",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2192",
+    "english": "sooner or later",
+    "japanese": "遅かれ早かれ",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2193",
+    "english": "face to face",
+    "japanese": "向かい合って・直接会って",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2194",
+    "english": "in a row",
+    "japanese": "連続して・一列に",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2195",
+    "english": "Just a moment.",
+    "japanese": "少々お待ちください",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2196",
+    "english": "Long time no see.",
+    "japanese": "久しぶり",
+    "type": "phrase",
+    "priority": 2
+  },
+  {
+    "id": "vocab-2197",
+    "english": "Could you say that again?",
+    "japanese": "もう一度言っていただけますか",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2198",
+    "english": "I'm afraid ...",
+    "japanese": "残念ながら～です・～ではないかと心配です",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2199",
+    "english": "That's too bad.",
+    "japanese": "それは残念ですね",
+    "type": "phrase",
+    "priority": 3
+  },
+  {
+    "id": "vocab-2200",
+    "english": "It doesn't matter.",
+    "japanese": "かまいません・問題ありません",
+    "type": "phrase",
+    "priority": 3
   }
 ]
