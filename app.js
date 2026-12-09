@@ -119,8 +119,10 @@ function restore() {
       const saved = data.states[name];
       const s = { ...newState(), ...saved, revealed: false };
       const allowed = eligible(s, name);
-      s.order = saved.order.filter(id => allowed.includes(id));
-      s.learned = saved.learned.filter(id => allowed.includes(id));
+      // A data reassessment changes the next round, not saved progress in this round.
+      const retained = id => available.has(id) && (name !== "review" || weakIds.includes(id));
+      s.order = saved.order.filter(retained);
+      s.learned = saved.learned.filter(retained);
       const next = saved.order.slice(saved.index).find(id => s.order.includes(id));
       // New IDs join the unvisited tail; retained cards keep their saved order.
       const retainedLength = s.order.length;
@@ -197,9 +199,9 @@ function syncReview() {
   const ids = eligible(s, "review");
   const current = s.order[s.index];
   const before = s.index;
-  s.order = s.order.filter(id => ids.includes(id));
+  s.order = s.order.filter(id => itemById(id) && weakIds.includes(id));
   s.order.push(...shuffle(ids.filter(id => !s.order.includes(id))));
-  s.learned = s.learned.filter(id => ids.includes(id));
+  s.learned = s.learned.filter(id => itemById(id) && weakIds.includes(id));
   s.index = s.order.includes(current) ? s.order.indexOf(current) : Math.min(before, Math.max(0, s.order.length - 1));
   if (s.order[s.index] !== current) s.revealed = false;
 }
@@ -272,7 +274,7 @@ function move(offset) {
   const allowed = eligible(s);
   const extended = [...s.order, ...allowed.filter(id => !s.order.includes(id))];
   const candidates = offset > 0 ? extended.slice(s.index + 1) : extended.slice(0, s.index).reverse();
-  const target = candidates.find(id => allowed.includes(id));
+  const target = candidates.find(id => itemById(id) && (mode !== "review" || weakIds.includes(id)));
   if (mode === "review") syncReview();
   if (target) s.index = s.order.indexOf(target);
   else if (offset > 0 && s.order.length) {
