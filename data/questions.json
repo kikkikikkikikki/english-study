@@ -18,7 +18,10 @@
     "english": "do",
     "japanese": "～をする",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・助動詞",
+    "reviewDecision": "注意欄へ移す",
+    "note": "助動詞は固定訳ではない。品詞に助動詞を追記し、疑問文・否定文の用法を注意欄に記載。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0004",
@@ -30,9 +33,12 @@
   {
     "id": "vocab-0005",
     "english": "take",
-    "japanese": "取る・持っていく・連れていく",
+    "japanese": "取る・持っていく・連れていく・（時間が）かかる",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0006",
@@ -86,9 +92,12 @@
   {
     "id": "vocab-0013",
     "english": "watch",
-    "japanese": "見る（テレビ・試合など）",
+    "japanese": "見る（テレビ・試合など）・腕時計",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0014",
@@ -198,9 +207,12 @@
   {
     "id": "vocab-0029",
     "english": "mean",
-    "japanese": "～を意味する",
+    "japanese": "～を意味する・～するつもりである",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0030",
@@ -226,9 +238,12 @@
   {
     "id": "vocab-0033",
     "english": "like",
-    "japanese": "好む・好きである",
+    "japanese": "好む・好きである・～のような／ように",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・前置詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0034",
@@ -296,9 +311,12 @@
   {
     "id": "vocab-0043",
     "english": "leave",
-    "japanese": "去る・出発する・残す",
+    "japanese": "去る・出発する・残す・置いていく",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0044",
@@ -394,9 +412,12 @@
   {
     "id": "vocab-0057",
     "english": "spend",
-    "japanese": "時間を過ごす・お金を使う",
+    "japanese": "（時間を）過ごす・（お金を）使う",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0058",
@@ -464,16 +485,22 @@
   {
     "id": "vocab-0067",
     "english": "help",
-    "japanese": "助ける・手伝う",
+    "japanese": "助ける・手伝う・助け",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0068",
     "english": "work",
-    "japanese": "働く・機能する",
+    "japanese": "働く・機能する・仕事・作品",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "作品は可算、仕事は通常不可算。名詞用法を追記。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0069",
@@ -485,16 +512,22 @@
   {
     "id": "sample-002",
     "english": "practice",
-    "japanese": "練習する",
+    "japanese": "練習する・練習",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0071",
     "english": "open",
-    "japanese": "開ける・開く",
+    "japanese": "開ける・開く・開いている",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・形容詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0072",
@@ -583,9 +616,12 @@
   {
     "id": "vocab-0084",
     "english": "answer",
-    "japanese": "答える",
+    "japanese": "答える・答え",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0085",
@@ -604,9 +640,12 @@
   {
     "id": "vocab-0087",
     "english": "change",
-    "japanese": "変える・変わる",
+    "japanese": "変える・変わる・変化・お釣り",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0088",
@@ -697,7 +736,7 @@
     "english": "celebrate",
     "japanese": "祝う",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0101",
@@ -842,9 +881,12 @@
   {
     "id": "vocab-0121",
     "english": "book",
-    "japanese": "本",
+    "japanese": "本・予約する",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0122",
@@ -970,14 +1012,14 @@
     "english": "dream",
     "japanese": "夢",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0140",
     "english": "culture",
     "japanese": "文化",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0141",
@@ -989,9 +1031,12 @@
   {
     "id": "vocab-0142",
     "english": "water",
-    "japanese": "水",
+    "japanese": "水・水をやる",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0143",
@@ -1019,21 +1064,21 @@
     "english": "sport",
     "japanese": "スポーツ・競技",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0147",
     "english": "museum",
     "japanese": "博物館・美術館",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0148",
     "english": "memory",
     "japanese": "記憶・思い出",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "sample-004",
@@ -1290,9 +1335,12 @@
   {
     "id": "vocab-0185",
     "english": "kind",
-    "japanese": "親切な",
+    "japanese": "親切な・種類",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "形容詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0186",
@@ -1409,9 +1457,12 @@
   {
     "id": "vocab-0202",
     "english": "before",
-    "japanese": "～の前に・～する前に",
+    "japanese": "～の前に・～する前に・以前に",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "前置詞・接続詞・副詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0203",
@@ -1614,7 +1665,10 @@
     "english": "look forward to",
     "japanese": "～を楽しみにしている",
     "type": "phrase",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "定型表現",
+    "reviewDecision": "注意欄へ移す",
+    "note": "後続の名詞・動名詞は注意欄に残す。表示は簡潔に。"
   },
   {
     "id": "sample-014",
@@ -1656,7 +1710,10 @@
     "english": "used to",
     "japanese": "以前は～していた・以前は～だった",
     "type": "phrase",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "定型表現",
+    "reviewDecision": "注意欄へ移す",
+    "note": "後ろは動詞原形。注意欄へ。"
   },
   {
     "id": "vocab-0238",
@@ -1754,35 +1811,35 @@
     "english": "environment",
     "japanese": "環境",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "sample-008",
     "english": "perhaps",
     "japanese": "たぶん・おそらく",
     "type": "word",
-    "priority": 1
+    "priority": 3
   },
   {
     "id": "sample-009",
     "english": "local",
     "japanese": "地元の・地域の",
     "type": "word",
-    "priority": 1
+    "priority": 2
   },
   {
     "id": "sample-019",
     "english": "so far",
     "japanese": "今までのところ・これまで",
     "type": "phrase",
-    "priority": 1
+    "priority": 3
   },
   {
     "id": "sample-020",
     "english": "by the way",
     "japanese": "ところで",
     "type": "phrase",
-    "priority": 1
+    "priority": 3
   },
   {
     "id": "vocab-0251",
@@ -1796,7 +1853,7 @@
     "english": "disagree",
     "japanese": "反対する・意見が異なる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0253",
@@ -1810,7 +1867,7 @@
     "english": "describe",
     "japanese": "（様子などを）説明する・描写する",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0255",
@@ -1866,14 +1923,14 @@
     "english": "communicate",
     "japanese": "意思を伝える・意思を通わせる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0263",
     "english": "express",
     "japanese": "表現する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0264",
@@ -1936,7 +1993,7 @@
     "english": "develop",
     "japanese": "発展する・発展させる・開発する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0273",
@@ -1957,7 +2014,7 @@
     "english": "discover",
     "japanese": "発見する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0276",
@@ -2006,7 +2063,7 @@
     "english": "collect",
     "japanese": "集める",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0283",
@@ -2076,7 +2133,7 @@
     "english": "lead",
     "japanese": "導く・先導する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0293",
@@ -2111,7 +2168,7 @@
     "english": "draw",
     "japanese": "描く・（線を）引く",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0298",
@@ -2125,14 +2182,14 @@
     "english": "wash",
     "japanese": "洗う",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0300",
     "english": "clean",
     "japanese": "掃除する・きれいにする・きれいな",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0301",
@@ -2153,21 +2210,21 @@
     "english": "smile",
     "japanese": "ほほえむ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0304",
     "english": "laugh",
     "japanese": "笑う",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0305",
     "english": "cry",
     "japanese": "泣く・叫ぶ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0306",
@@ -2181,14 +2238,17 @@
     "english": "surprise",
     "japanese": "驚かせる・驚き",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0308",
     "english": "miss",
-    "japanese": "逃す・乗り遅れる・恋しく思う",
+    "japanese": "逃す・乗り遅れる・恋しく思う・欠席する",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞",
+    "reviewDecision": "採用推奨",
+    "note": "miss classなどの基本義。維持可。"
   },
   {
     "id": "vocab-0309",
@@ -2216,56 +2276,59 @@
     "english": "fill",
     "japanese": "満たす・いっぱいにする",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0313",
     "english": "sleep",
     "japanese": "眠る",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0314",
     "english": "hurt",
     "japanese": "傷つける・痛む",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0315",
     "english": "rest",
-    "japanese": "休む・休息",
+    "japanese": "休む・休息・残り",
     "type": "word",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0316",
     "english": "exercise",
     "japanese": "運動する・運動・練習問題",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0317",
     "english": "dance",
     "japanese": "踊る",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0318",
     "english": "sing",
     "japanese": "歌う",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0319",
     "english": "die",
     "japanese": "死ぬ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0320",
@@ -2286,7 +2349,7 @@
     "english": "member",
     "japanese": "一員・会員",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0323",
@@ -2307,14 +2370,14 @@
     "english": "community",
     "japanese": "地域社会・共同体",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0326",
     "english": "volunteer",
     "japanese": "ボランティア・自ら進んで申し出る",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0327",
@@ -2370,21 +2433,21 @@
     "english": "tradition",
     "japanese": "伝統",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0335",
     "english": "festival",
     "japanese": "祭り・祭典",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0336",
     "english": "event",
     "japanese": "行事・出来事",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0337",
@@ -2426,14 +2489,14 @@
     "english": "earth",
     "japanese": "地球・土",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0343",
     "english": "energy",
     "japanese": "エネルギー",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0344",
@@ -2445,9 +2508,12 @@
   {
     "id": "vocab-0345",
     "english": "waste",
-    "japanese": "無駄・廃棄物",
+    "japanese": "無駄・廃棄物・無駄にする",
     "type": "word",
-    "priority": 3
+    "priority": 2,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0346",
@@ -2461,28 +2527,31 @@
     "english": "animal",
     "japanese": "動物",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0348",
     "english": "plant",
-    "japanese": "植物",
+    "japanese": "植物・植える・工場",
     "type": "word",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0349",
     "english": "forest",
     "japanese": "森林",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0350",
     "english": "river",
     "japanese": "川",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0351",
@@ -2496,14 +2565,14 @@
     "english": "weather",
     "japanese": "天気",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0353",
     "english": "season",
     "japanese": "季節",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0354",
@@ -2517,14 +2586,14 @@
     "english": "body",
     "japanese": "体",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0356",
     "english": "heart",
     "japanese": "心臓・心",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0357",
@@ -2552,7 +2621,7 @@
     "english": "knowledge",
     "japanese": "知識",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0361",
@@ -2580,7 +2649,7 @@
     "english": "effort",
     "japanese": "努力",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0365",
@@ -2643,7 +2712,7 @@
     "english": "service",
     "japanese": "サービス",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0374",
@@ -2657,7 +2726,7 @@
     "english": "restaurant",
     "japanese": "レストラン",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0376",
@@ -2690,9 +2759,12 @@
   {
     "id": "vocab-0380",
     "english": "right",
-    "japanese": "正しい・右の・右に",
+    "japanese": "正しい・右の・右に・権利",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "形容詞・副詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0381",
@@ -2734,14 +2806,14 @@
     "english": "natural",
     "japanese": "自然の・自然な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0387",
     "english": "traditional",
     "japanese": "伝統的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0388",
@@ -2755,21 +2827,21 @@
     "english": "international",
     "japanese": "国際的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0390",
     "english": "foreign",
     "japanese": "外国の",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0391",
     "english": "public",
     "japanese": "公共の・公の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0392",
@@ -2797,21 +2869,21 @@
     "english": "sick",
     "japanese": "病気の・気分が悪い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0396",
     "english": "rich",
     "japanese": "豊かな・裕福な",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0397",
     "english": "poor",
     "japanese": "貧しい・不得意な・質の悪い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0398",
@@ -2825,28 +2897,28 @@
     "english": "wide",
     "japanese": "幅の広い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0400",
     "english": "deep",
     "japanese": "深い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0401",
     "english": "heavy",
     "japanese": "重い・（雨などが）激しい",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0402",
     "english": "light",
     "japanese": "軽い・明るい・光・明かり",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0403",
@@ -2860,35 +2932,35 @@
     "english": "hot",
     "japanese": "暑い・熱い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0405",
     "english": "cold",
     "japanese": "寒い・冷たい",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0406",
     "english": "expensive",
     "japanese": "値段が高い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0407",
     "english": "cheap",
     "japanese": "値段が安い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0408",
     "english": "quiet",
     "japanese": "静かな",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0409",
@@ -2935,9 +3007,12 @@
   {
     "id": "vocab-0415",
     "english": "may",
-    "japanese": "～してもよい・～かもしれない",
+    "japanese": "～かもしれない・～してもよい",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "助動詞",
+    "reviewDecision": "採用推奨",
+    "note": "推量を先に置く。許可も基本義として維持。"
   },
   {
     "id": "vocab-0416",
@@ -2965,7 +3040,10 @@
     "english": "who",
     "japanese": "誰",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "疑問代名詞・関係代名詞",
+    "reviewDecision": "注意欄へ移す",
+    "note": "関係代名詞は先行詞の人を説明する働き。『～する人』を固定訳にしない。注意欄へ。"
   },
   {
     "id": "vocab-0420",
@@ -2979,14 +3057,20 @@
     "english": "which",
     "japanese": "どちら・どれ・どの",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "疑問代名詞・疑問限定詞・関係代名詞",
+    "reviewDecision": "注意欄へ移す",
+    "note": "関係代名詞は先行詞の物・動物等を説明する働き。固定訳ではない。注意欄へ。"
   },
   {
     "id": "vocab-0422",
     "english": "where",
     "japanese": "どこに・どこで",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "疑問副詞・関係副詞",
+    "reviewDecision": "注意欄へ移す",
+    "note": "関係副詞は場所を説明する節を導く。『～する場所』は先行詞も含めた訳。注意欄へ。"
   },
   {
     "id": "vocab-0423",
@@ -3070,7 +3154,7 @@
     "english": "get along with",
     "japanese": "～とうまくやっていく",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0435",
@@ -3105,7 +3189,7 @@
     "english": "come true",
     "japanese": "（夢などが）実現する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0440",
@@ -3126,21 +3210,21 @@
     "english": "take out",
     "japanese": "取り出す・持ち出す",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0443",
     "english": "take place",
     "japanese": "（行事などが）行われる・起こる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0444",
     "english": "take a picture",
     "japanese": "写真を撮る",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0445",
@@ -3224,7 +3308,7 @@
     "english": "throw away",
     "japanese": "捨てる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0457",
@@ -3259,7 +3343,7 @@
     "english": "hear from",
     "japanese": "～から連絡をもらう",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0462",
@@ -3350,7 +3434,7 @@
     "english": "be used to",
     "japanese": "～に慣れている（名詞・動名詞が続く）",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0475",
@@ -3588,7 +3672,7 @@
     "english": "mix",
     "japanese": "混ぜる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0509",
@@ -3607,16 +3691,22 @@
   {
     "id": "vocab-0511",
     "english": "taste",
-    "japanese": "味がする・味見する",
+    "japanese": "味がする・味見する・味",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0512",
     "english": "smell",
-    "japanese": "においがする・においをかぐ",
+    "japanese": "においがする・においをかぐ・におい",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0513",
@@ -3637,14 +3727,14 @@
     "english": "appear",
     "japanese": "現れる・～のように見える",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0516",
     "english": "act",
     "japanese": "行動する・演じる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0517",
@@ -3658,14 +3748,14 @@
     "english": "attend",
     "japanese": "～に出席する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0519",
     "english": "graduate",
     "japanese": "卒業する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0520",
@@ -3686,35 +3776,38 @@
     "english": "achieve",
     "japanese": "達成する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0523",
     "english": "support",
-    "japanese": "支える・支持する",
+    "japanese": "支える・支持する・支援",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0524",
     "english": "encourage",
     "japanese": "励ます・促す",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0525",
     "english": "respect",
     "japanese": "尊敬する・尊重する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0526",
     "english": "trust",
     "japanese": "信頼する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0527",
@@ -3742,7 +3835,7 @@
     "english": "report",
     "japanese": "報告する・報告",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0531",
@@ -3756,7 +3849,7 @@
     "english": "translate",
     "japanese": "翻訳する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0533",
@@ -3798,28 +3891,28 @@
     "english": "copy",
     "japanese": "写す・複製する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0539",
     "english": "record",
     "japanese": "記録する・録音する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0540",
     "english": "search",
     "japanese": "探す・捜索する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0541",
     "english": "connect",
     "japanese": "つなぐ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0542",
@@ -3833,14 +3926,14 @@
     "english": "produce",
     "japanese": "生産する・作り出す",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0544",
     "english": "design",
     "japanese": "設計する・デザインする",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0545",
@@ -3854,14 +3947,14 @@
     "english": "fix",
     "japanese": "修理する・固定する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0547",
     "english": "paint",
     "japanese": "絵の具で描く・塗る",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0548",
@@ -3896,7 +3989,7 @@
     "english": "rise",
     "japanese": "上がる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0553",
@@ -3959,7 +4052,7 @@
     "english": "hit",
     "japanese": "打つ・ぶつかる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0562",
@@ -3980,7 +4073,7 @@
     "english": "raise",
     "japanese": "上げる・育てる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0565",
@@ -3992,9 +4085,12 @@
   {
     "id": "vocab-0566",
     "english": "name",
-    "japanese": "名前",
+    "japanese": "名前・名付ける",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0567",
@@ -4020,16 +4116,22 @@
   {
     "id": "vocab-0570",
     "english": "point",
-    "japanese": "点・要点",
+    "japanese": "点・要点・指さす",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0571",
     "english": "end",
-    "japanese": "終わり・端",
+    "japanese": "終わり・端・終わる・終える",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0572",
@@ -4041,9 +4143,12 @@
   {
     "id": "vocab-0573",
     "english": "room",
-    "japanese": "部屋",
+    "japanese": "部屋・空きスペース",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "修正推奨",
+    "note": "中学生向けに『余地』を平易にする。"
   },
   {
     "id": "vocab-0574",
@@ -4064,14 +4169,14 @@
     "english": "door",
     "japanese": "ドア",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0577",
     "english": "window",
     "japanese": "窓",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0578",
@@ -4085,7 +4190,7 @@
     "english": "wall",
     "japanese": "壁",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0580",
@@ -4099,35 +4204,35 @@
     "english": "chair",
     "japanese": "いす",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0582",
     "english": "desk",
     "japanese": "机",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0583",
     "english": "bed",
     "japanese": "ベッド",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0584",
     "english": "bag",
     "japanese": "かばん・袋",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0585",
     "english": "box",
     "japanese": "箱",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0586",
@@ -4148,7 +4253,7 @@
     "english": "clock",
     "japanese": "時計",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0589",
@@ -4169,7 +4274,7 @@
     "english": "internet",
     "japanese": "インターネット",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0592",
@@ -4183,7 +4288,7 @@
     "english": "pen",
     "japanese": "ペン",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0594",
@@ -4225,7 +4330,7 @@
     "english": "bridge",
     "japanese": "橋",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0600",
@@ -4237,9 +4342,12 @@
   {
     "id": "vocab-0601",
     "english": "train",
-    "japanese": "列車",
+    "japanese": "列車・訓練する",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0602",
@@ -4281,21 +4389,27 @@
     "english": "hotel",
     "japanese": "ホテル",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0608",
     "english": "park",
-    "japanese": "公園",
+    "japanese": "公園・駐車する",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0609",
     "english": "shop",
-    "japanese": "店",
+    "japanese": "店・買い物をする",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0610",
@@ -4309,7 +4423,7 @@
     "english": "hospital",
     "japanese": "病院",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0612",
@@ -4363,16 +4477,19 @@
   {
     "id": "vocab-0619",
     "english": "sky",
-    "japanese": "空",
+    "japanese": "空（そら）",
     "type": "word",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0620",
     "english": "sun",
     "japanese": "太陽",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0621",
@@ -4393,14 +4510,14 @@
     "english": "wind",
     "japanese": "風",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0624",
     "english": "flower",
     "japanese": "花",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0625",
@@ -4414,14 +4531,14 @@
     "english": "bird",
     "japanese": "鳥",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0627",
     "english": "fish",
     "japanese": "魚",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0628",
@@ -4433,9 +4550,12 @@
   {
     "id": "vocab-0629",
     "english": "hand",
-    "japanese": "手",
+    "japanese": "手・手渡す",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0630",
@@ -4447,9 +4567,12 @@
   {
     "id": "vocab-0631",
     "english": "face",
-    "japanese": "顔",
+    "japanese": "顔・直面する",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "難読ではないが『（問題などに）直面する』の例を注意欄に。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0632",
@@ -4491,14 +4614,14 @@
     "english": "tooth",
     "japanese": "歯",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0638",
     "english": "accident",
     "japanese": "事故",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0639",
@@ -4608,16 +4731,19 @@
   {
     "id": "vocab-0654",
     "english": "warm",
-    "japanese": "暖かい",
+    "japanese": "暖かい・温かい",
     "type": "word",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "形容詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0655",
     "english": "cool",
     "japanese": "涼しい・かっこいい",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0656",
@@ -4673,14 +4799,17 @@
     "english": "sweet",
     "japanese": "甘い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0664",
     "english": "empty",
-    "japanese": "空の",
+    "japanese": "空（から）の・中身がない",
     "type": "word",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "形容詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0665",
@@ -4694,28 +4823,28 @@
     "english": "weak",
     "japanese": "弱い",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0667",
     "english": "honest",
     "japanese": "正直な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0668",
     "english": "polite",
     "japanese": "礼儀正しい",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0669",
     "english": "lucky",
     "japanese": "運のよい",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0670",
@@ -4897,7 +5026,10 @@
     "english": "that",
     "japanese": "あれ・あの・～ということ",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "指示代名詞・限定詞・接続詞・関係代名詞",
+    "reviewDecision": "注意欄へ移す",
+    "note": "関係代名詞は固定訳なし。人・物を説明する節を導くと注意欄に記載。"
   },
   {
     "id": "vocab-0696",
@@ -5056,9 +5188,12 @@
   {
     "id": "vocab-0718",
     "english": "so",
-    "japanese": "だから・とても",
+    "japanese": "だから・とても・そう",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "接続詞・副詞・代用表現（副詞）",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0719",
@@ -5189,9 +5324,12 @@
   {
     "id": "vocab-0737",
     "english": "There is ...",
-    "japanese": "…がある・いる",
+    "japanese": "～がある・いる（単数・不可算）",
     "type": "phrase",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "構文",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0738",
@@ -5203,9 +5341,12 @@
   {
     "id": "vocab-0739",
     "english": "had better",
-    "japanese": "～したほうがよい",
+    "japanese": "～したほうがよい（強い忠告）",
     "type": "phrase",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "熟語・定型表現",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-0740",
@@ -5345,14 +5486,14 @@
     "english": "a number of",
     "japanese": "多くの～",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0760",
     "english": "the number of",
     "japanese": "～の数",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0761",
@@ -5373,7 +5514,7 @@
     "english": "in time",
     "japanese": "間に合って",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0764",
@@ -5387,7 +5528,7 @@
     "english": "at once",
     "japanese": "すぐに・一斉に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0766",
@@ -5408,7 +5549,7 @@
     "english": "in the past",
     "japanese": "過去に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0769",
@@ -5429,7 +5570,7 @@
     "english": "in the middle of",
     "japanese": "～の途中で・真ん中に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0772",
@@ -5443,7 +5584,7 @@
     "english": "far from",
     "japanese": "～から遠く離れて",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0774",
@@ -5464,21 +5605,21 @@
     "english": "be bad at",
     "japanese": "～が苦手である",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0777",
     "english": "be popular with",
     "japanese": "～に人気がある",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0778",
     "english": "be excited about",
     "japanese": "～にわくわくしている",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0779",
@@ -5513,7 +5654,7 @@
     "english": "make friends with",
     "japanese": "～と友達になる",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0784",
@@ -5604,7 +5745,7 @@
     "english": "more and more",
     "japanese": "ますます・ますます多くの",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0797",
@@ -5618,14 +5759,14 @@
     "english": "in other words",
     "japanese": "言い換えると",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0799",
     "english": "by oneself",
     "japanese": "一人で・自力で",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0800",
@@ -5646,7 +5787,7 @@
     "english": "avoid",
     "japanese": "避ける",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0803",
@@ -5688,14 +5829,14 @@
     "english": "challenge",
     "japanese": "挑戦する・挑戦",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0809",
     "english": "complete",
     "japanese": "完成させる・完全な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0810",
@@ -5737,7 +5878,7 @@
     "english": "discuss",
     "japanese": "話し合う",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0816",
@@ -5751,7 +5892,7 @@
     "english": "dress",
     "japanese": "服を着る・（人に）服を着せる・ドレス",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0818",
@@ -5954,7 +6095,7 @@
     "english": "prevent",
     "japanese": "防ぐ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0847",
@@ -6087,14 +6228,14 @@
     "english": "wrap",
     "japanese": "包む",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-0866",
     "english": "address",
     "japanese": "住所",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0867",
@@ -6171,7 +6312,7 @@
     "english": "conversation",
     "japanese": "会話",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0878",
@@ -6213,7 +6354,7 @@
     "english": "farm",
     "japanese": "農場",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0884",
@@ -6227,7 +6368,7 @@
     "english": "field",
     "japanese": "野原・分野・競技場",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0886",
@@ -6269,7 +6410,7 @@
     "english": "grammar",
     "japanese": "文法",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0892",
@@ -6290,7 +6431,7 @@
     "english": "ground",
     "japanese": "地面・運動場",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0895",
@@ -6339,21 +6480,21 @@
     "english": "land",
     "japanese": "陸地・土地",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0902",
     "english": "line",
     "japanese": "線・列",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0903",
     "english": "machine",
     "japanese": "機械",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0904",
@@ -6444,7 +6585,7 @@
     "english": "program",
     "japanese": "番組・計画・プログラム",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0917",
@@ -6458,21 +6599,21 @@
     "english": "robot",
     "japanese": "ロボット",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0919",
     "english": "screen",
     "japanese": "画面・スクリーン",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0920",
     "english": "ship",
     "japanese": "船",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0921",
@@ -6514,7 +6655,7 @@
     "english": "village",
     "japanese": "村",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0927",
@@ -6568,9 +6709,12 @@
   {
     "id": "vocab-0934",
     "english": "test",
-    "japanese": "試験・テスト",
+    "japanese": "試験・テスト・試す",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-0935",
@@ -6682,7 +6826,7 @@
     "english": "project",
     "japanese": "計画・事業・課題",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0951",
@@ -6703,21 +6847,21 @@
     "english": "space",
     "japanese": "空間・宇宙",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0954",
     "english": "speech",
     "japanese": "演説・スピーチ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0955",
     "english": "direction",
     "japanese": "方向・指示",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0956",
@@ -6794,7 +6938,7 @@
     "english": "active",
     "japanese": "活動的な・活発な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0967",
@@ -6850,21 +6994,21 @@
     "english": "comfortable",
     "japanese": "快適な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0975",
     "english": "convenient",
     "japanese": "便利な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0976",
     "english": "crowded",
     "japanese": "混雑した",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0977",
@@ -6913,28 +7057,28 @@
     "english": "following",
     "japanese": "次の・以下の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0984",
     "english": "funny",
     "japanese": "おかしい・面白い",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-0985",
     "english": "global",
     "japanese": "世界的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0986",
     "english": "ill",
     "japanese": "病気の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0987",
@@ -7018,7 +7162,7 @@
     "english": "recent",
     "japanese": "最近の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-0999",
@@ -7032,7 +7176,7 @@
     "english": "serious",
     "japanese": "深刻な・真剣な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1001",
@@ -7046,21 +7190,21 @@
     "english": "soft",
     "japanese": "柔らかい",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1003",
     "english": "strange",
     "japanese": "奇妙な・見慣れない",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1004",
     "english": "successful",
     "japanese": "成功した",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1005",
@@ -7095,7 +7239,7 @@
     "english": "wild",
     "japanese": "野生の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1010",
@@ -7578,14 +7722,14 @@
     "english": "be similar to",
     "japanese": "～に似ている",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1079",
     "english": "be sorry for",
     "japanese": "～を気の毒に思う・～のことを申し訳なく思う",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1080",
@@ -7599,7 +7743,7 @@
     "english": "care about",
     "japanese": "～を気にかける",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1082",
@@ -7613,7 +7757,7 @@
     "english": "clean up",
     "japanese": "きれいに片付ける",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1084",
@@ -7627,7 +7771,7 @@
     "english": "cut down",
     "japanese": "（木などを）切り倒す",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1086",
@@ -7655,7 +7799,7 @@
     "english": "fall asleep",
     "japanese": "眠りにつく",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1090",
@@ -7725,7 +7869,7 @@
     "english": "have a chance to do",
     "japanese": "～する機会がある",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1100",
@@ -7739,14 +7883,14 @@
     "english": "hear about",
     "japanese": "～のことを聞いて知る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1102",
     "english": "introduce oneself",
     "japanese": "自己紹介する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1103",
@@ -7774,21 +7918,21 @@
     "english": "laugh at",
     "japanese": "～を笑う",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1107",
     "english": "leave for",
     "japanese": "～に向けて出発する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1108",
     "english": "look around",
     "japanese": "周りを見回す",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1109",
@@ -7809,7 +7953,7 @@
     "english": "point at",
     "japanese": "～を指さす",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1112",
@@ -7823,7 +7967,7 @@
     "english": "put away",
     "japanese": "片付ける",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1114",
@@ -7837,7 +7981,7 @@
     "english": "run away",
     "japanese": "逃げる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1116",
@@ -7886,7 +8030,7 @@
     "english": "take turns",
     "japanese": "交代で～する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1123",
@@ -7914,7 +8058,7 @@
     "english": "try on",
     "japanese": "試着する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1127",
@@ -7928,7 +8072,7 @@
     "english": "work on",
     "japanese": "～に取り組む",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1129",
@@ -7949,7 +8093,7 @@
     "english": "at the age of",
     "japanese": "～歳のときに",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1132",
@@ -7970,7 +8114,7 @@
     "english": "for a while",
     "japanese": "しばらくの間",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1135",
@@ -7984,35 +8128,35 @@
     "english": "in a hurry",
     "japanese": "急いで",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1137",
     "english": "in danger",
     "japanese": "危険にさらされて",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1138",
     "english": "in this way",
     "japanese": "このようにして",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1139",
     "english": "little by little",
     "japanese": "少しずつ",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1140",
     "english": "no longer",
     "japanese": "もはや～ない",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1141",
@@ -8066,9 +8210,12 @@
   {
     "id": "vocab-1148",
     "english": "It is ... of A to do",
-    "japanese": "～するとはAは…だ",
+    "japanese": "～するとはAは…だ（人の性質を評価）",
     "type": "phrase",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "熟語・構文",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-1149",
@@ -8089,14 +8236,14 @@
     "english": "affect",
     "japanese": "～に影響を与える",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1152",
     "english": "apply",
     "japanese": "申し込む・適用する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1153",
@@ -8124,21 +8271,21 @@
     "english": "brush",
     "japanese": "ブラシをかける・磨く",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1157",
     "english": "cancel",
     "japanese": "取り消す・中止する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1158",
     "english": "clap",
     "japanese": "拍手する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1159",
@@ -8173,7 +8320,7 @@
     "english": "disappear",
     "japanese": "消える",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1164",
@@ -8187,7 +8334,7 @@
     "english": "exchange",
     "japanese": "交換する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1166",
@@ -8264,21 +8411,24 @@
     "english": "lie",
     "japanese": "横たわる・うそをつく",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1177",
     "english": "limit",
     "japanese": "制限する・限度",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1178",
     "english": "match",
-    "japanese": "合う・一致する",
+    "japanese": "合う・一致する・試合",
     "type": "word",
-    "priority": 3
+    "priority": 2,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-1179",
@@ -8292,7 +8442,7 @@
     "english": "nod",
     "japanese": "うなずく",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1181",
@@ -8362,21 +8512,21 @@
     "english": "relax",
     "japanese": "くつろぐ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1191",
     "english": "release",
     "japanese": "解放する・放出する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1192",
     "english": "remain",
     "japanese": "残る・～のままでいる",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1193",
@@ -8390,14 +8540,14 @@
     "english": "retire",
     "japanese": "退職する・引退する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1195",
     "english": "roll",
     "japanese": "転がる・転がす",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1196",
@@ -8411,7 +8561,7 @@
     "english": "sail",
     "japanese": "航海する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1198",
@@ -8425,7 +8575,7 @@
     "english": "serve",
     "japanese": "（食事を）出す・仕える",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1200",
@@ -8446,7 +8596,7 @@
     "english": "shut",
     "japanese": "閉める・閉じる",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1203",
@@ -8502,7 +8652,7 @@
     "english": "whisper",
     "japanese": "ささやく",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1211",
@@ -8593,14 +8743,14 @@
     "english": "action",
     "japanese": "行動",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1224",
     "english": "advantage",
     "japanese": "利点",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1225",
@@ -8614,7 +8764,7 @@
     "english": "amount",
     "japanese": "量・総額",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1227",
@@ -8635,14 +8785,14 @@
     "english": "article",
     "japanese": "記事",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1230",
     "english": "attention",
     "japanese": "注意・注目・関心",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1231",
@@ -8677,14 +8827,14 @@
     "english": "boat",
     "japanese": "ボート・小舟",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1236",
     "english": "bottle",
     "japanese": "びん・ボトル",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1237",
@@ -8703,9 +8853,12 @@
   {
     "id": "vocab-1239",
     "english": "capital",
-    "japanese": "首都・資本",
+    "japanese": "首都・資本・大文字",
     "type": "word",
-    "priority": 2
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-1240",
@@ -8775,7 +8928,7 @@
     "english": "condition",
     "japanese": "状態・条件",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1250",
@@ -8803,7 +8956,7 @@
     "english": "customer",
     "japanese": "客（店などの）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1254",
@@ -8824,21 +8977,21 @@
     "english": "degree",
     "japanese": "度・程度",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1257",
     "english": "detail",
     "japanese": "詳細",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1258",
     "english": "distance",
     "japanese": "距離",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1259",
@@ -8852,14 +9005,14 @@
     "english": "driver",
     "japanese": "運転手",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1261",
     "english": "effect",
     "japanese": "影響・効果",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1262",
@@ -8880,14 +9033,14 @@
     "english": "farmer",
     "japanese": "農家の人",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1265",
     "english": "feeling",
     "japanese": "感情・気持ち",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1266",
@@ -8934,16 +9087,19 @@
   {
     "id": "vocab-1272",
     "english": "guide",
-    "japanese": "案内人・案内書",
+    "japanese": "案内人・案内書・案内する",
     "type": "word",
-    "priority": 2
+    "priority": 2,
+    "partOfSpeech": "名詞・動詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-1273",
     "english": "habit",
     "japanese": "習慣",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1274",
@@ -8957,7 +9113,7 @@
     "english": "instruction",
     "japanese": "指示・説明",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1276",
@@ -8978,7 +9134,7 @@
     "english": "level",
     "japanese": "水準・高さ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1279",
@@ -9006,7 +9162,7 @@
     "english": "method",
     "japanese": "方法",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1283",
@@ -9027,14 +9183,14 @@
     "english": "note",
     "japanese": "メモ・注記",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1286",
     "english": "partner",
     "japanese": "相手・仲間",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1287",
@@ -9048,14 +9204,14 @@
     "english": "period",
     "japanese": "期間・時代",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1289",
     "english": "product",
     "japanese": "製品",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1290",
@@ -9069,14 +9225,14 @@
     "english": "quality",
     "japanese": "品質・質",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1292",
     "english": "role",
     "japanese": "役割",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1293",
@@ -9097,7 +9253,7 @@
     "english": "traffic",
     "japanese": "交通",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1296",
@@ -9111,7 +9267,7 @@
     "english": "umbrella",
     "japanese": "傘",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1298",
@@ -9209,28 +9365,28 @@
     "english": "absent",
     "japanese": "欠席している・不在の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1312",
     "english": "alive",
     "japanese": "生きている",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1313",
     "english": "asleep",
     "japanese": "眠っている",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1314",
     "english": "awake",
     "japanese": "目が覚めている",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1315",
@@ -9242,16 +9398,19 @@
   {
     "id": "vocab-1316",
     "english": "broken",
-    "japanese": "壊れた",
+    "japanese": "壊れた・breakの過去分詞",
     "type": "word",
-    "priority": 3
+    "priority": 2,
+    "partOfSpeech": "形容詞・動詞（活用形）",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-1317",
     "english": "clever",
     "japanese": "賢い",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1318",
@@ -9272,14 +9431,14 @@
     "english": "dead",
     "japanese": "死んだ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1321",
     "english": "direct",
     "japanese": "直接の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1322",
@@ -9293,28 +9452,28 @@
     "english": "electric",
     "japanese": "電気の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1324",
     "english": "environmental",
     "japanese": "環境の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1325",
     "english": "exact",
     "japanese": "正確な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1326",
     "english": "extra",
     "japanese": "追加の・余分な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1327",
@@ -9349,14 +9508,17 @@
     "english": "huge",
     "japanese": "巨大な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1332",
     "english": "left",
-    "japanese": "左の・左に",
+    "japanese": "左の・左に・leaveの過去形／過去分詞",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "形容詞・副詞・動詞（活用形）",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-1333",
@@ -9370,7 +9532,7 @@
     "english": "lovely",
     "japanese": "すてきな",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1335",
@@ -9384,7 +9546,7 @@
     "english": "nervous",
     "japanese": "緊張している",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1337",
@@ -9398,7 +9560,7 @@
     "english": "ordinary",
     "japanese": "普通の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1339",
@@ -9419,14 +9581,14 @@
     "english": "positive",
     "japanese": "前向きな・肯定的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1342",
     "english": "negative",
     "japanese": "否定的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1343",
@@ -9510,28 +9672,28 @@
     "english": "brown",
     "japanese": "茶色の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1355",
     "english": "gray",
     "japanese": "灰色の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1356",
     "english": "pink",
     "japanese": "ピンク色の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1357",
     "english": "purple",
     "japanese": "紫色の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1358",
@@ -9594,14 +9756,14 @@
     "english": "clearly",
     "japanese": "はっきりと",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1367",
     "english": "easily",
     "japanese": "簡単に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1368",
@@ -9629,7 +9791,7 @@
     "english": "hardly",
     "japanese": "ほとんど～ない",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1372",
@@ -9851,9 +10013,12 @@
   {
     "id": "vocab-1403",
     "english": "past",
-    "japanese": "～を通り過ぎて",
+    "japanese": "～を通り過ぎて・過去・過去の",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "前置詞・名詞・形容詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-1404",
@@ -9867,7 +10032,7 @@
     "english": "within",
     "japanese": "～以内に・～の範囲内に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1406",
@@ -9916,7 +10081,7 @@
     "english": "all of a sudden",
     "japanese": "突然",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1413",
@@ -9972,7 +10137,7 @@
     "english": "be careful about",
     "japanese": "～に注意する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1421",
@@ -10000,14 +10165,14 @@
     "english": "be known for",
     "japanese": "～で知られている",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1425",
     "english": "be satisfied with",
     "japanese": "～に満足している",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1426",
@@ -10042,7 +10207,7 @@
     "english": "compare A with B",
     "japanese": "AをBと比較する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1431",
@@ -10091,35 +10256,35 @@
     "english": "focus on",
     "japanese": "～に集中する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1438",
     "english": "for free",
     "japanese": "無料で",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1439",
     "english": "get lost",
     "japanese": "道に迷う",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1440",
     "english": "get well",
     "japanese": "元気になる・回復する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1441",
     "english": "get used to",
     "japanese": "～に慣れる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1442",
@@ -10133,7 +10298,7 @@
     "english": "hand in",
     "japanese": "提出する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1444",
@@ -10147,14 +10312,14 @@
     "english": "have a seat",
     "japanese": "座る・着席する",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1446",
     "english": "hold on",
     "japanese": "少し待つ・そのまま待つ",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1447",
@@ -10224,7 +10389,7 @@
     "english": "make a decision",
     "japanese": "決定する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1457",
@@ -10238,7 +10403,7 @@
     "english": "make a plan",
     "japanese": "計画を立てる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1459",
@@ -10280,14 +10445,14 @@
     "english": "once a week",
     "japanese": "週に一度",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1465",
     "english": "put A into B",
     "japanese": "AをBに入れる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1466",
@@ -10364,7 +10529,7 @@
     "english": "take notes",
     "japanese": "メモを取る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1477",
@@ -10448,14 +10613,14 @@
     "english": "have A do",
     "japanese": "Aに～してもらう・～させる",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1489",
     "english": "see A doing",
     "japanese": "Aが～しているのを見る",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1490",
@@ -10504,7 +10669,7 @@
     "english": "forget doing",
     "japanese": "～したことを忘れる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1497",
@@ -10546,7 +10711,7 @@
     "english": "rent",
     "japanese": "借りる・貸す",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1503",
@@ -10567,7 +10732,7 @@
     "english": "shave",
     "japanese": "ひげをそる",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1506",
@@ -10581,14 +10746,14 @@
     "english": "sew",
     "japanese": "縫う",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1508",
     "english": "peel",
     "japanese": "皮をむく",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1509",
@@ -10602,7 +10767,7 @@
     "english": "dig",
     "japanese": "掘る",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1511",
@@ -10616,7 +10781,7 @@
     "english": "wipe",
     "japanese": "拭く",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1513",
@@ -10630,7 +10795,7 @@
     "english": "stretch",
     "japanese": "伸ばす",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1515",
@@ -10644,7 +10809,7 @@
     "english": "swing",
     "japanese": "揺れる・揺らす",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1517",
@@ -10742,7 +10907,7 @@
     "english": "apologize",
     "japanese": "謝る",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1531",
@@ -10819,7 +10984,7 @@
     "english": "elect",
     "japanese": "選挙で選ぶ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1542",
@@ -10889,7 +11054,7 @@
     "english": "absorb",
     "japanese": "吸収する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1552",
@@ -10910,21 +11075,21 @@
     "english": "bloom",
     "japanese": "咲く（花が）",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1555",
     "english": "chase",
     "japanese": "追いかける",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1556",
     "english": "hunt",
     "japanese": "狩る・狩りをする",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1557",
@@ -10938,21 +11103,21 @@
     "english": "scream",
     "japanese": "悲鳴を上げる",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1559",
     "english": "stare",
     "japanese": "じっと見つめる",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1560",
     "english": "sigh",
     "japanese": "ため息をつく",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1561",
@@ -11008,14 +11173,14 @@
     "english": "husband",
     "japanese": "夫",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1569",
     "english": "wife",
     "japanese": "妻",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1570",
@@ -11036,21 +11201,21 @@
     "english": "roof",
     "japanese": "屋根",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1573",
     "english": "stairs",
     "japanese": "階段",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1574",
     "english": "soap",
     "japanese": "せっけん",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1575",
@@ -11106,14 +11271,14 @@
     "english": "menu",
     "japanese": "メニュー",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1583",
     "english": "plate",
     "japanese": "皿",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1584",
@@ -11127,7 +11292,7 @@
     "english": "finger",
     "japanese": "指",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1586",
@@ -11141,7 +11306,7 @@
     "english": "neck",
     "japanese": "首",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1588",
@@ -11155,14 +11320,14 @@
     "english": "knee",
     "japanese": "ひざ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1590",
     "english": "stomach",
     "japanese": "胃・おなか",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1591",
@@ -11183,14 +11348,14 @@
     "english": "pain",
     "japanese": "痛み",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1594",
     "english": "fever",
     "japanese": "熱・発熱",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1595",
@@ -11211,7 +11376,7 @@
     "english": "bicycle",
     "japanese": "自転車",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1598",
@@ -11225,7 +11390,7 @@
     "english": "port",
     "japanese": "港",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1600",
@@ -11267,7 +11432,7 @@
     "english": "hill",
     "japanese": "丘",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1606",
@@ -11295,7 +11460,7 @@
     "english": "grass",
     "japanese": "草",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1610",
@@ -11307,16 +11472,19 @@
   {
     "id": "vocab-1611",
     "english": "seed",
-    "japanese": "種",
+    "japanese": "種（たね）",
     "type": "word",
-    "priority": 2
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-1612",
     "english": "insect",
     "japanese": "昆虫",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1613",
@@ -11344,7 +11512,7 @@
     "english": "law",
     "japanese": "法律",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1617",
@@ -11386,7 +11554,7 @@
     "english": "company",
     "japanese": "会社",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1623",
@@ -11421,7 +11589,7 @@
     "english": "market",
     "japanese": "市場",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1628",
@@ -11540,7 +11708,7 @@
     "english": "password",
     "japanese": "パスワード",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1645",
@@ -11610,14 +11778,14 @@
     "english": "title",
     "japanese": "題名・タイトル",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1655",
     "english": "topic",
     "japanese": "話題・題目",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1656",
@@ -11645,7 +11813,7 @@
     "english": "uniform",
     "japanese": "制服",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1660",
@@ -11713,30 +11881,33 @@
   {
     "id": "vocab-1669",
     "english": "raw",
-    "japanese": "生の",
+    "japanese": "生（なま）の",
     "type": "word",
-    "priority": 2
+    "priority": 2,
+    "partOfSpeech": "形容詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-1670",
     "english": "shallow",
     "japanese": "浅い",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1671",
     "english": "steep",
     "japanese": "急な（坂など）",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1672",
     "english": "straight",
     "japanese": "まっすぐな・まっすぐに",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1673",
@@ -11771,7 +11942,7 @@
     "english": "snowy",
     "japanese": "雪の降る",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1678",
@@ -11876,7 +12047,7 @@
     "english": "helpful",
     "japanese": "役に立つ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1693",
@@ -12191,7 +12362,7 @@
     "english": "rather",
     "japanese": "かなり・むしろ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1738",
@@ -12205,7 +12376,7 @@
     "english": "exactly",
     "japanese": "正確に・ちょうど",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1740",
@@ -12380,21 +12551,21 @@
     "english": "Take care.",
     "japanese": "お元気で・気をつけて",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1765",
     "english": "Good luck.",
     "japanese": "幸運を祈ります・頑張って",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1766",
     "english": "Help yourself.",
     "japanese": "ご自由にどうぞ",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1767",
@@ -12436,7 +12607,7 @@
     "english": "What about ...?",
     "japanese": "～はどうですか",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1773",
@@ -12590,7 +12761,7 @@
     "english": "break out",
     "japanese": "（火事・戦争などが）起こる",
     "type": "phrase",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1795",
@@ -12618,7 +12789,7 @@
     "english": "pay for",
     "japanese": "～の代金を払う",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1799",
@@ -12723,7 +12894,7 @@
     "english": "rather than",
     "japanese": "～よりもむしろ",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1814",
@@ -12849,7 +13020,7 @@
     "english": "be ready to do",
     "japanese": "～する準備ができている",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1832",
@@ -12947,42 +13118,45 @@
     "english": "hear A doing",
     "japanese": "Aが～しているのを聞く",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1846",
     "english": "see A do",
-    "japanese": "Aが～するのを見る",
+    "japanese": "Aが～するのを見る（動作全体）",
     "type": "phrase",
-    "priority": 2
+    "priority": 3,
+    "partOfSpeech": "熟語・構文",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-1847",
     "english": "find A B",
     "japanese": "AがBだとわかる・AをBだと思う",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1848",
     "english": "call A B",
     "japanese": "AをBと呼ぶ",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1849",
     "english": "It is said that ...",
     "japanese": "～と言われている",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1850",
     "english": "I wonder if ...",
     "japanese": "～だろうか・～かどうか気になる",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1851",
@@ -13003,21 +13177,21 @@
     "english": "chew",
     "japanese": "かむ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1854",
     "english": "swallow",
     "japanese": "飲み込む",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1855",
     "english": "board",
     "japanese": "（乗り物に）乗り込む・板",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1856",
@@ -13150,7 +13324,7 @@
     "english": "confirm",
     "japanese": "確認する",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1875",
@@ -13164,7 +13338,7 @@
     "english": "intend",
     "japanese": "～するつもりである",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1877",
@@ -13206,7 +13380,7 @@
     "english": "distribute",
     "japanese": "配る",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1883",
@@ -13269,21 +13443,21 @@
     "english": "spill",
     "japanese": "こぼす",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1892",
     "english": "leak",
     "japanese": "漏れる・漏らす",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1893",
     "english": "trap",
     "japanese": "閉じ込める・わな",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1894",
@@ -13332,7 +13506,7 @@
     "english": "launch",
     "japanese": "打ち上げる・開始する",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1901",
@@ -13353,7 +13527,7 @@
     "english": "dislike",
     "japanese": "嫌う・好まない",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1904",
@@ -13374,7 +13548,7 @@
     "english": "essay",
     "japanese": "作文・小論文",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1907",
@@ -13402,7 +13576,7 @@
     "english": "quiz",
     "japanese": "小テスト・クイズ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1911",
@@ -13416,7 +13590,7 @@
     "english": "towel",
     "japanese": "タオル",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1913",
@@ -13437,28 +13611,28 @@
     "english": "pocket",
     "japanese": "ポケット",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1916",
     "english": "jacket",
     "japanese": "上着",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1917",
     "english": "knife",
     "japanese": "ナイフ・包丁",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1918",
     "english": "chopsticks",
     "japanese": "箸（はし）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1919",
@@ -13472,7 +13646,7 @@
     "english": "sandwich",
     "japanese": "サンドイッチ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1921",
@@ -13528,7 +13702,7 @@
     "english": "guest",
     "japanese": "客・招待客",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1929",
@@ -13570,14 +13744,14 @@
     "english": "opportunity",
     "japanese": "機会",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1935",
     "english": "relationship",
     "japanese": "関係",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1936",
@@ -13689,7 +13863,7 @@
     "english": "speed",
     "japanese": "速さ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1952",
@@ -13717,7 +13891,7 @@
     "english": "pond",
     "japanese": "池",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-1956",
@@ -13759,7 +13933,7 @@
     "english": "zoo",
     "japanese": "動物園",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-1962",
@@ -13773,7 +13947,7 @@
     "english": "solution",
     "japanese": "解決策",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1964",
@@ -13787,7 +13961,7 @@
     "english": "conclusion",
     "japanese": "結論",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1966",
@@ -13843,28 +14017,28 @@
     "english": "task",
     "japanese": "課題・仕事",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1974",
     "english": "option",
     "japanese": "選択肢",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1975",
     "english": "possibility",
     "japanese": "可能性",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1976",
     "english": "truth",
     "japanese": "真実",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1977",
@@ -13913,7 +14087,7 @@
     "english": "headache",
     "japanese": "頭痛",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1984",
@@ -13941,7 +14115,7 @@
     "english": "emergency",
     "japanese": "緊急事態",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-1988",
@@ -14025,7 +14199,7 @@
     "english": "midnight",
     "japanese": "真夜中",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2000",
@@ -14039,7 +14213,7 @@
     "english": "yen",
     "japanese": "円（通貨）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2002",
@@ -14053,7 +14227,7 @@
     "english": "apartment",
     "japanese": "アパートなどの一室",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2004",
@@ -14067,7 +14241,7 @@
     "english": "alphabet",
     "japanese": "アルファベット",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2006",
@@ -14081,14 +14255,17 @@
     "english": "ruler",
     "japanese": "定規",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2008",
     "english": "principal",
-    "japanese": "校長",
+    "japanese": "校長・主要な",
     "type": "word",
-    "priority": 3
+    "priority": 2,
+    "partOfSpeech": "名詞・形容詞",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-2009",
@@ -14109,7 +14286,7 @@
     "english": "tennis",
     "japanese": "テニス",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2012",
@@ -14165,14 +14342,14 @@
     "english": "oxygen",
     "japanese": "酸素",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2020",
     "english": "breath",
     "japanese": "息（いき）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2021",
@@ -14207,14 +14384,17 @@
     "english": "spicy",
     "japanese": "辛（から）い",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2026",
     "english": "frozen",
-    "japanese": "凍った",
+    "japanese": "凍った・freezeの過去分詞",
     "type": "word",
-    "priority": 2
+    "priority": 1,
+    "partOfSpeech": "形容詞・動詞（活用形）",
+    "reviewDecision": "品詞併修正",
+    "note": "基本義・用法の補完または誤読防止として妥当。 品詞・用法欄も更新。"
   },
   {
     "id": "vocab-2027",
@@ -14235,14 +14415,14 @@
     "english": "rude",
     "japanese": "失礼な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2030",
     "english": "shy",
     "japanese": "恥ずかしがりの",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2031",
@@ -14319,7 +14499,7 @@
     "english": "general",
     "japanese": "一般的な",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2042",
@@ -14438,7 +14618,7 @@
     "english": "temporary",
     "japanese": "一時的な",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2059",
@@ -14473,7 +14653,7 @@
     "english": "visible",
     "japanese": "目に見える",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2064",
@@ -14487,14 +14667,14 @@
     "english": "daily",
     "japanese": "毎日の・毎日",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2066",
     "english": "thus",
     "japanese": "したがって・このように",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2067",
@@ -14536,14 +14716,14 @@
     "english": "mainly",
     "japanese": "主に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2073",
     "english": "generally",
     "japanese": "一般に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2074",
@@ -14585,7 +14765,7 @@
     "english": "slowly",
     "japanese": "ゆっくりと",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2080",
@@ -14683,14 +14863,14 @@
     "english": "upstairs",
     "japanese": "上の階に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2094",
     "english": "downstairs",
     "japanese": "下の階に",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2095",
@@ -14760,7 +14940,7 @@
     "english": "It's up to you.",
     "japanese": "あなた次第です",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2105",
@@ -14823,14 +15003,14 @@
     "english": "in conclusion",
     "japanese": "結論として",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2114",
     "english": "in the same way",
     "japanese": "同じように",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2115",
@@ -14844,7 +15024,7 @@
     "english": "in the end",
     "japanese": "結局",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2117",
@@ -14865,21 +15045,21 @@
     "english": "result in",
     "japanese": "～という結果をもたらす",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2120",
     "english": "result from",
     "japanese": "～から生じる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2121",
     "english": "lead to",
     "japanese": "～につながる・～を引き起こす",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2122",
@@ -14893,21 +15073,21 @@
     "english": "make progress",
     "japanese": "進歩する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2124",
     "english": "make an effort",
     "japanese": "努力する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2125",
     "english": "make use of",
     "japanese": "～を利用する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2126",
@@ -14935,7 +15115,7 @@
     "english": "do the dishes",
     "japanese": "皿を洗う",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2130",
@@ -14956,42 +15136,42 @@
     "english": "get dressed",
     "japanese": "服を着る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2133",
     "english": "get married",
     "japanese": "結婚する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2134",
     "english": "miss the bus",
     "japanese": "バスに乗り遅れる",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2135",
     "english": "make a reservation",
     "japanese": "予約する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2136",
     "english": "have a fever",
     "japanese": "熱がある",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2137",
     "english": "have a headache",
     "japanese": "頭痛がする",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2138",
@@ -15005,7 +15185,7 @@
     "english": "keep a promise",
     "japanese": "約束を守る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2140",
@@ -15033,21 +15213,21 @@
     "english": "be supposed to do",
     "japanese": "～することになっている・～すべきだ",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2144",
     "english": "look back on",
     "japanese": "～を振り返る",
     "type": "phrase",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2145",
     "english": "get rid of",
     "japanese": "～を取り除く",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2146",
@@ -15068,7 +15248,7 @@
     "english": "take over",
     "japanese": "～を引き継ぐ",
     "type": "phrase",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2149",
@@ -15103,21 +15283,21 @@
     "english": "pass away",
     "japanese": "亡くなる",
     "type": "phrase",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2154",
     "english": "move on",
     "japanese": "次に進む",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2155",
     "english": "drop by",
     "japanese": "立ち寄る",
     "type": "phrase",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2156",
@@ -15166,28 +15346,28 @@
     "english": "apply for",
     "japanese": "～に応募する・～を申し込む",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2163",
     "english": "refer to",
     "japanese": "～について述べる・～を参照する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2164",
     "english": "share A with B",
     "japanese": "AをBと共有する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2165",
     "english": "explain A to B",
     "japanese": "AをBに説明する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2166",
@@ -15201,7 +15381,7 @@
     "english": "protect A from B",
     "japanese": "AをBから守る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2168",
@@ -15229,42 +15409,42 @@
     "english": "advise A to do",
     "japanese": "Aに～するよう助言する・勧める",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2172",
     "english": "promise to do",
     "japanese": "～することを約束する",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2173",
     "english": "refuse to do",
     "japanese": "～するのを断る・～することを拒む（こばむ）",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2174",
     "english": "offer to do",
     "japanese": "～することを申し出る",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2175",
     "english": "fail to do",
     "japanese": "～できない・～し損なう",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2176",
     "english": "tend to do",
     "japanese": "～する傾向がある",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2177",
@@ -15283,16 +15463,22 @@
   {
     "id": "vocab-2179",
     "english": "hear A do",
-    "japanese": "Aが～するのを聞く",
+    "japanese": "Aが～するのを聞く（動作全体）",
     "type": "phrase",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "重要構文",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-2180",
     "english": "have A done",
-    "japanese": "Aを～してもらう",
+    "japanese": "Aを～してもらう・Aを～される",
     "type": "phrase",
-    "priority": 3
+    "priority": 2,
+    "partOfSpeech": "重要構文",
+    "reviewDecision": "採用推奨",
+    "note": "後者は被害・経験を表す場合。例：have my bike stolen。"
   },
   {
     "id": "vocab-2181",
@@ -15313,7 +15499,7 @@
     "english": "whether to do",
     "japanese": "～すべきかどうか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2184",
@@ -15348,21 +15534,21 @@
     "english": "plenty of",
     "japanese": "たくさんの～",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2189",
     "english": "a variety of",
     "japanese": "さまざまな～",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2190",
     "english": "at noon",
     "japanese": "正午に",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2191",
@@ -15397,7 +15583,7 @@
     "english": "Just a moment.",
     "japanese": "少々お待ちください",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2196",
@@ -15411,14 +15597,14 @@
     "english": "Could you say that again?",
     "japanese": "もう一度言っていただけますか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2198",
     "english": "I'm afraid ...",
     "japanese": "残念ながら～です・～ではないかと心配です",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2199",
@@ -15754,21 +15940,21 @@
     "english": "sang",
     "japanese": "singの過去形",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2247",
     "english": "sat",
     "japanese": "sitの過去形・過去分詞",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2248",
     "english": "slept",
     "japanese": "sleepの過去形・過去分詞",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2249",
@@ -15787,23 +15973,26 @@
   {
     "id": "vocab-2251",
     "english": "being",
-    "japanese": "beのing形・存在するもの",
+    "japanese": "beのing形・存在・生き物",
     "type": "word",
-    "priority": 3
+    "priority": 3,
+    "partOfSpeech": "動詞（活用形）・名詞",
+    "reviewDecision": "採用推奨",
+    "note": "生き物は可算名詞、存在は不可算用法。"
   },
   {
     "id": "vocab-2252",
     "english": "actor",
     "japanese": "俳優",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2253",
     "english": "artist",
     "japanese": "芸術家",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2254",
@@ -15831,7 +16020,7 @@
     "english": "sock",
     "japanese": "靴下",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2258",
@@ -15845,42 +16034,42 @@
     "english": "pants",
     "japanese": "ズボン",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2260",
     "english": "sweater",
     "japanese": "セーター",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2261",
     "english": "cap",
     "japanese": "帽子（つば付き）・ふた",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2262",
     "english": "bench",
     "japanese": "ベンチ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2263",
     "english": "band",
     "japanese": "楽団・バンド・帯",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2264",
     "english": "basketball",
     "japanese": "バスケットボール",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2265",
@@ -15894,14 +16083,14 @@
     "english": "volleyball",
     "japanese": "バレーボール",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2267",
     "english": "pool",
     "japanese": "プール",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2268",
@@ -15915,63 +16104,63 @@
     "english": "bookstore",
     "japanese": "書店",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2270",
     "english": "supermarket",
     "japanese": "スーパーマーケット",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2271",
     "english": "dish",
     "japanese": "皿・料理",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2272",
     "english": "soup",
     "japanese": "スープ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2273",
     "english": "bath",
     "japanese": "入浴・風呂",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2274",
     "english": "planet",
     "japanese": "惑星",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2275",
     "english": "player",
     "japanese": "選手・演奏者",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2276",
     "english": "singer",
     "japanese": "歌手",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2277",
     "english": "grandparent",
     "japanese": "祖父・祖母（どちらか一人）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2278",
@@ -16013,21 +16202,21 @@
     "english": "mice",
     "japanese": "ネズミ（mouseの複数形）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2284",
     "english": "scissors",
     "japanese": "はさみ（複数形）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2285",
     "english": "glasses",
     "japanese": "眼鏡（めがね）・コップ（glassの複数形）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2286",
@@ -16062,49 +16251,49 @@
     "english": "Australia",
     "japanese": "オーストラリア",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2291",
     "english": "Canada",
     "japanese": "カナダ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2292",
     "english": "India",
     "japanese": "インド",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2293",
     "english": "France",
     "japanese": "フランス",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2294",
     "english": "Germany",
     "japanese": "ドイツ",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2295",
     "english": "Korea",
     "japanese": "朝鮮半島・韓国（文脈による）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2296",
     "english": "aquarium",
     "japanese": "水族館",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2297",
@@ -16125,28 +16314,28 @@
     "english": "castle",
     "japanese": "城",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2300",
     "english": "chef",
     "japanese": "料理人",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2301",
     "english": "cucumber",
     "japanese": "キュウリ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2302",
     "english": "cabbage",
     "japanese": "キャベツ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2303",
@@ -16279,49 +16468,49 @@
     "english": "calendar",
     "japanese": "カレンダー",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2322",
     "english": "wallet",
     "japanese": "財布",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2323",
     "english": "stamp",
     "japanese": "切手・印（しるし）",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2324",
     "english": "mail",
     "japanese": "郵便・郵送する",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2325",
     "english": "email",
     "japanese": "電子メール・メールを送る",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2326",
     "english": "TV",
     "japanese": "テレビ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2327",
     "english": "radio",
     "japanese": "ラジオ",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2328",
@@ -16403,9 +16592,12 @@
   {
     "id": "vocab-2339",
     "english": "sheep",
-    "japanese": "ヒツジ",
+    "japanese": "ヒツジ（単数・複数とも同じ形）",
     "type": "word",
-    "priority": 2
+    "priority": 2,
+    "partOfSpeech": "名詞（単複同形）",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・用法の補完または誤読防止として妥当。"
   },
   {
     "id": "vocab-2340",
@@ -16426,21 +16618,21 @@
     "english": "panda",
     "japanese": "パンダ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2343",
     "english": "dolphin",
     "japanese": "イルカ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2344",
     "english": "rainbow",
     "japanese": "虹（にじ）",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2345",
@@ -16468,7 +16660,7 @@
     "english": "racket",
     "japanese": "ラケット",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2349",
@@ -16489,7 +16681,7 @@
     "english": "harbor",
     "japanese": "港",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2352",
@@ -16517,14 +16709,14 @@
     "english": "luck",
     "japanese": "運",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2356",
     "english": "lot",
     "japanese": "区画された土地・（a lotで）たくさん",
     "type": "word",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2357",
@@ -16545,21 +16737,21 @@
     "english": "Italy",
     "japanese": "イタリア",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2360",
     "english": "Thailand",
     "japanese": "タイ",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2361",
     "english": "mouse",
     "japanese": "ネズミ・（コンピューターの）マウス",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2362",
@@ -16650,7 +16842,7 @@
     "english": "ripe",
     "japanese": "熟した",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2375",
@@ -16678,14 +16870,14 @@
     "english": "wealthy",
     "japanese": "裕福な",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2379",
     "english": "modest",
     "japanese": "控えめな・質素な",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2380",
@@ -16713,7 +16905,7 @@
     "english": "minor",
     "japanese": "小さな・重要でない・未成年者",
     "type": "word",
-    "priority": 2
+    "priority": 1
   },
   {
     "id": "vocab-2384",
@@ -16734,105 +16926,105 @@
     "english": "eleventh",
     "japanese": "11番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2387",
     "english": "twelfth",
     "japanese": "12番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2388",
     "english": "thirteenth",
     "japanese": "13番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2389",
     "english": "fourteenth",
     "japanese": "14番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2390",
     "english": "fifteenth",
     "japanese": "15番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2391",
     "english": "sixteenth",
     "japanese": "16番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2392",
     "english": "seventeenth",
     "japanese": "17番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2393",
     "english": "eighteenth",
     "japanese": "18番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2394",
     "english": "nineteenth",
     "japanese": "19番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2395",
     "english": "twentieth",
     "japanese": "20番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2396",
     "english": "twenty-first",
     "japanese": "21番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2397",
     "english": "thirtieth",
     "japanese": "30番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2398",
     "english": "thirty-first",
     "japanese": "31番目の",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2399",
     "english": "billion",
     "japanese": "10億",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2400",
     "english": "whom",
     "japanese": "誰を・誰に（whoの目的格）",
     "type": "word",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2401",
@@ -16909,21 +17101,21 @@
     "english": "What's up?",
     "japanese": "どうしたの・最近どう？",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2412",
     "english": "How come ...?",
     "japanese": "どうして～なの？",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2413",
     "english": "How soon",
     "japanese": "あとどのくらいで",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2414",
@@ -16937,7 +17129,7 @@
     "english": "How deep",
     "japanese": "どのくらい深い",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2416",
@@ -16958,7 +17150,7 @@
     "english": "What if ...?",
     "japanese": "もし～ならどうなる？",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2419",
@@ -17049,21 +17241,21 @@
     "english": "Do you mind if ...?",
     "japanese": "～してもよいですか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2432",
     "english": "Would you please ...?",
     "japanese": "～していただけますか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2433",
     "english": "would rather do",
     "japanese": "むしろ～したい",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2434",
@@ -17077,14 +17269,14 @@
     "english": "How do you like ...?",
     "japanese": "～をどう思いますか・～はいかがですか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2436",
     "english": "How was ...?",
     "japanese": "～はどうでしたか",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2437",
@@ -17154,7 +17346,7 @@
     "english": "have been in",
     "japanese": "～にずっといる（現在完了）",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2447",
@@ -17175,7 +17367,7 @@
     "english": "be allowed to do",
     "japanese": "～することを許される",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2450",
@@ -17189,7 +17381,7 @@
     "english": "It is possible that ...",
     "japanese": "～という可能性がある",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2452",
@@ -17231,35 +17423,35 @@
     "english": "no more than",
     "japanese": "わずか～（数量の少なさを強調）",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2458",
     "english": "no less than",
     "japanese": "～も（数量の多さを強調）",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2459",
     "english": "in the afternoon",
     "japanese": "午後に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2460",
     "english": "in the evening",
     "japanese": "夕方に・夜に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2461",
     "english": "on weekends",
     "japanese": "週末に",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2462",
@@ -17385,14 +17577,14 @@
     "english": "take a bus",
     "japanese": "バスに乗る",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2480",
     "english": "take a test",
     "japanese": "試験を受ける",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2481",
@@ -17427,14 +17619,14 @@
     "english": "go straight",
     "japanese": "まっすぐ進む",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2486",
     "english": "ask A for B",
     "japanese": "AにBを求める",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2487",
@@ -17469,7 +17661,7 @@
     "english": "be used to do",
     "japanese": "～するために使われる",
     "type": "phrase",
-    "priority": 2
+    "priority": 3
   },
   {
     "id": "vocab-2492",
@@ -17483,14 +17675,14 @@
     "english": "convenience store",
     "japanese": "コンビニエンスストア",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2494",
     "english": "department store",
     "japanese": "デパート",
     "type": "phrase",
-    "priority": 3
+    "priority": 2
   },
   {
     "id": "vocab-2495",
@@ -17498,5 +17690,305 @@
     "japanese": "アイスクリーム",
     "type": "phrase",
     "priority": 2
+  },
+  {
+    "id": "vocab-2496",
+    "english": "now",
+    "japanese": "今・現在",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "副詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2497",
+    "english": "fun",
+    "japanese": "楽しみ・楽しいこと",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2498",
+    "english": "few",
+    "japanese": "ほとんどない（数）",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "限定詞・代名詞（数量）",
+    "reviewDecision": "品詞修正推奨",
+    "note": "複数可算名詞。a few（いくつか）と対比。"
+  },
+  {
+    "id": "vocab-2499",
+    "english": "little",
+    "japanese": "小さい・ほとんどない（量）",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "形容詞・限定詞・代名詞（数量）",
+    "reviewDecision": "品詞修正推奨",
+    "note": "量の意味は不可算名詞。a little（少し）と対比。"
+  },
+  {
+    "id": "vocab-2500",
+    "english": "less",
+    "japanese": "より少ない・より少なく",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "比較級・限定詞・代名詞・副詞",
+    "reviewDecision": "採用推奨",
+    "note": "littleの数量・程度の比較変化。可算名詞の数の比較はfewerが基本。"
+  },
+  {
+    "id": "vocab-2501",
+    "english": "least",
+    "japanese": "最も少ない・最も少なく",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "最上級・限定詞・代名詞・副詞",
+    "reviewDecision": "採用推奨",
+    "note": "littleの数量・程度の比較変化。可算名詞の数の比較はfewerが基本。"
+  },
+  {
+    "id": "vocab-2502",
+    "english": "such",
+    "japanese": "そのような・こんな",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "限定詞・代名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2503",
+    "english": "piece",
+    "japanese": "一切れ・一つ・作品",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2504",
+    "english": "front",
+    "japanese": "前・正面",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2505",
+    "english": "quarter",
+    "japanese": "4分の1・15分",
+    "type": "word",
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2506",
+    "english": "term",
+    "japanese": "用語・期間・学期",
+    "type": "word",
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2507",
+    "english": "circle",
+    "japanese": "円・輪",
+    "type": "word",
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2508",
+    "english": "post",
+    "japanese": "投稿する・投稿・郵便",
+    "type": "word",
+    "priority": 2,
+    "partOfSpeech": "動詞・名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2509",
+    "english": "newspaper",
+    "japanese": "新聞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2510",
+    "english": "diversity",
+    "japanese": "多様性（さまざまな違いがあること）",
+    "type": "word",
+    "priority": 2,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "訳語修正推奨",
+    "note": "意味が直感的にわかる短い補足。"
+  },
+  {
+    "id": "vocab-2511",
+    "english": "hometown",
+    "japanese": "故郷（ふるさと）・出身地",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "名詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2512",
+    "english": "what to do",
+    "japanese": "何をすべきか",
+    "type": "phrase",
+    "priority": 3,
+    "partOfSpeech": "疑問詞＋不定詞",
+    "reviewDecision": "採用推奨",
+    "note": "基本義・品詞・綴りは妥当。追加方針の範囲内。"
+  },
+  {
+    "id": "vocab-2513",
+    "english": "as well",
+    "japanese": "～も・～もまた",
+    "type": "phrase",
+    "priority": 3,
+    "partOfSpeech": "副詞句",
+    "reviewDecision": "訳語修正推奨",
+    "note": "文末でよく使う付加の表現。"
+  },
+  {
+    "id": "vocab-2514",
+    "english": "May",
+    "japanese": "5月",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "固有名詞・月名",
+    "reviewDecision": "条件付き採用",
+    "note": "mayとの大小文字を無視した重複1組。指定IDのみ例外、実機検証が条件。"
+  },
+  {
+    "id": "vocab-2515",
+    "english": "held",
+    "japanese": "holdの過去形・過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形・過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "hold – held – held。原形ID一致。"
+  },
+  {
+    "id": "vocab-2516",
+    "english": "kept",
+    "japanese": "keepの過去形・過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形・過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "keep – kept – kept。原形ID一致。"
+  },
+  {
+    "id": "vocab-2517",
+    "english": "paid",
+    "japanese": "payの過去形・過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形・過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "pay – paid – paid。原形ID一致。"
+  },
+  {
+    "id": "vocab-2518",
+    "english": "spoken",
+    "japanese": "speakの過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "speak – spoke – spoken。原形ID一致。"
+  },
+  {
+    "id": "vocab-2519",
+    "english": "sung",
+    "japanese": "singの過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "sing – sang – sung。原形ID一致。"
+  },
+  {
+    "id": "vocab-2520",
+    "english": "stood",
+    "japanese": "standの過去形・過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形・過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "stand – stood – stood。原形ID一致。"
+  },
+  {
+    "id": "vocab-2521",
+    "english": "understood",
+    "japanese": "understandの過去形・過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形・過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "understand – understood – understood。原形ID一致。"
+  },
+  {
+    "id": "vocab-2522",
+    "english": "wore",
+    "japanese": "wearの過去形",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去形）",
+    "reviewDecision": "採用推奨",
+    "note": "wear – wore – worn。原形ID一致。"
+  },
+  {
+    "id": "vocab-2523",
+    "english": "worn",
+    "japanese": "wearの過去分詞",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "動詞（過去分詞）",
+    "reviewDecision": "採用推奨",
+    "note": "wear – wore – worn。原形ID一致。"
+  },
+  {
+    "id": "vocab-2524",
+    "english": "may be",
+    "japanese": "～かもしれない（may＋be）",
+    "type": "phrase",
+    "priority": 3,
+    "partOfSpeech": "助動詞＋be（本動詞・助動詞）",
+    "reviewDecision": "訳語修正推奨",
+    "note": "beは本動詞にも助動詞にもなる。maybeとの区別を重視。"
+  },
+  {
+    "id": "vocab-2525",
+    "english": "maybe",
+    "japanese": "たぶん・もしかすると",
+    "type": "word",
+    "priority": 3,
+    "partOfSpeech": "副詞",
+    "reviewDecision": "追加承認待ち・採用推奨",
+    "note": "maybeは副詞。追加可否はユーザー承認が必要。"
   }
 ]
